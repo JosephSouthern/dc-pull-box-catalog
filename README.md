@@ -1,0 +1,30 @@
+# DC Catalog Builder
+
+[Download the catalog](https://josephsouthern.github.io/dc-pull-box-catalog/catalog.json) or read the [coverage report](https://josephsouthern.github.io/dc-pull-box-catalog/report.json).
+
+GitHub Actions refreshes the catalog on Wednesdays at 9 a.m. Chicago time. Use Actions → Publish catalog → Run workflow for an immediate refresh. Pushes to main test and publish the committed snapshot. Failed validation stops deployment and leaves the last good Pages version available.
+
+Run locally from this repository with Python 3.8+ and curl.
+
+```sh
+python3 builder.py --incremental
+python3 -m unittest
+```
+
+Incremental builds reuse the committed history, recheck recent weeks and fetch missing Wednesdays. Run without --incremental for a full backfill.
+
+## Results
+
+- [catalog.json](catalog.json) contains the single-issue records. No user reading state is stored here.
+- [report.json](report.json) tracks the issue count by Wednesday, unresolved direct links, the Ultra check date, unmatched Ultra entries including collections, and any missing previous IDs. A rejected build can produce a diagnostic report without replacing the app catalog.
+- The lunar field is the distributor product code for the selected issue. Use the print date in the [Lunar release selector](https://www.lunardistribution.com/) to check it. The cache JSON stores the precise workbook URL. [DCUI book sitemaps](https://www.dcuniverseinfinite.com/sitemap.xml) supply canonical HTTPS links. [Ultra Latest Releases](https://www.dcuniverseinfinite.com/collections/new-to-read-dcu-row-ultra) supplies dated availability checks. These checks do not establish the day an issue was first added.
+- Rebuild cached data with `python3 builder.py --offline`. Add `--preview` to write cache/preview.json instead of updating the app. Use `--through YYYY-MM-DD` for an earlier preview. Cache files are disposable. Leave seed.json in place to preserve the original IDs and curated notes.
+
+## Selection and review
+
+Use US DC Comics numbered singles from Lunar, including one-shots, annuals and MAD. Use Wednesday as the box label. December 26, 2024 was a Thursday shipment. May 3, 2025 includes the new All In FCBD special. [December 31, 2025](https://comicbookclublive.com/2025/12/01/top-11-dc-comics-for-december-2025/) had no new DC singles. If a Wednesday has no DC rows the builder also checks Thursday when available. Check other exceptional dates manually and add confirmed extra dates to sources.collect. The builder does not survey every non-Wednesday or digital-only publication.
+
+The importer skips collected editions, cover variants, retailer bundles, facsimiles, later printings, special reissues and samplers. Consolidate by UPC family and issue number. Editorial overrides belong in names.json and seed.json. Run IDs and links use different keys so a new DCUI URL does not reset reading status. A direct URL requires a matching public issue slug and number or a curated seed link. Series punctuation, imprints and run years are inferred and should be reviewed for relaunches. Absence of a link does not prove unavailability.
+
+Before publishing, review unexpected count changes, missing matches and new series. The builder refuses missing previous IDs, duplicate records, malformed URLs, absent Wednesday files, unexpected empty weeks and an entirely unmatched Ultra snapshot. It replaces catalog.json atomically. A changed product code needs explicit ID reconciliation. Keep the old ID in seed.json when correcting a record.
+

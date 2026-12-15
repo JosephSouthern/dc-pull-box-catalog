@@ -1,0 +1,225 @@
+[
+  {
+    "id": "dc-all-in-special-2024-1",
+    "series": "DC All In Special",
+    "number": "1",
+    "line": "DC",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-all-in-special-2024-1/66c533e8-e0cb-41e4-af73-d040bdccb603",
+    "note": "Suggested start • A new era for DC.",
+    "event": "DC All In",
+    "order": 2,
+    "optional": false
+  },
+  {
+    "id": "absolute-power-2024-4",
+    "series": "Absolute Power",
+    "number": "4",
+    "line": "DC",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-power-2024-4/2df9f1dc-509e-4b94-8943-cf3781950405",
+    "note": "Optional lead-in • Read first if you want the previous event’s finale.",
+    "event": "DC All In",
+    "order": 1,
+    "optional": true
+  },
+  {
+    "id": "batman-2016-153",
+    "series": "Batman",
+    "number": "153",
+    "line": "DC",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-2016-153/13b0ab80-ae1f-4414-b761-3d05dc07d07c",
+    "note": "Starting point • The Dying City begins."
+  },
+  {
+    "id": "birds-of-prey-2023-14",
+    "series": "Birds of Prey",
+    "number": "14",
+    "line": "DC",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/birds-of-prey-2023-14/a0e98734-87fb-4246-a282-cb5fe6d5c055"
+  },
+  {
+    "id": "dc-horror-presents-creature-commandos-2024-1",
+    "series": "Creature Commandos",
+    "number": "1",
+    "line": "DC Horror",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-horror-presents-creature-commandos-2024-1/9ee7d674-ab90-4f3e-a860-a4a1717a91fc",
+    "note": "Starting point • First issue."
+  },
+  {
+    "id": "multiversus-collision-detected-2024-2",
+    "series": "MultiVersus: Collision Detected",
+    "number": "2",
+    "line": "Licensed",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/multiversus-collision-detected-2024-2/31515875-4daa-4bd3-bd37-0f3ec29b1389"
+  },
+  {
+    "id": "my-adventures-with-superman-2024-5",
+    "series": "My Adventures with Superman",
+    "number": "5",
+    "line": "All Ages",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/my-adventures-with-superman-2024-5/a2f02c7b-115c-4e7c-b1f4-2dc3108b4737"
+  },
+  {
+    "id": "plastic-man-no-more-2024-2",
+    "series": "Plastic Man No More!",
+    "number": "2",
+    "line": "DC Black Label",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/plastic-man-no-more-2024-2/e7f38115-6c80-4aa0-aa65-c0bc7465ce99"
+  },
+  {
+    "id": "poison-ivy-2022-26",
+    "series": "Poison Ivy",
+    "number": "26",
+    "line": "DC",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-26/e9e2ca46-61cb-406a-96ec-f3efe31ed2e3"
+  },
+  {
+    "id": "scooby-doo-where-are-you-2010-130",
+    "series": "Scooby-Doo, Where Are You?",
+    "number": "130",
+    "line": "All Ages",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/scooby-doo-where-are-you-2010-130/03bc2fda-c57b-489d-be41-589b65c54a3e"
+  },
+  {
+    "id": "shazam-2023-16",
+    "series": "Shazam!",
+    "number": "16",
+    "line": "DC",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/shazam-2023-16/3f04e48b-e3bb-4b1a-938a-20c98d38cf69"
+  },
+  {
+    "id": "the-batman-scooby-doo-mysteries-2024-10",
+    "series": "The Batman & Scooby-Doo Mysteries",
+    "number": "10",
+    "line": "All Ages",
+    "print": "2024-10-02",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-batman-scooby-doo-mysteries-2024-10/d567b058-91cb-4431-9e8e-6cd2aa0c0eaa"
+  },
+  {
+    "id": "the-jokers-christmas-carol-2026-1",
+    "series": "The Joker’s Christmas Carol",
+    "number": "1",
+    "line": "DC",
+    "print": "2026-12-02",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-jokers-christmas-carol-2026-1/ecc1d86a-619b-4ded-8d19-a989225f931d"
+  },
+  {
+    "id": "barbara-gordon-breakout-2026-7",
+    "series": "Barbara Gordon: Breakout",
+    "number": "7",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/barbara-gordon-breakout-2026-7/bd7a048d-3c9b-4127-bab5-e23ce61c9ca4"
+  },
+  {
+    "id": "teen-titans-2026-3",
+    "series": "Teen Titans",
+    "number": "3",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/teen-titans-2026-3/10a148da-8a2f-48d9-a811-2f15d0e54d4f"
+  },
+  {
+    "id": "the-fury-of-firestorm-2026-8",
+    "series": "The Fury of Firestorm",
+    "number": "8",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-fury-of-firestorm-2026-8/8b3b0cb5-3248-4e68-8cee-49131dbd88e4"
+  },
+  {
+    "id": "action-comics-2016-1104",
+    "series": "Action Comics",
+    "number": "1104",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1104/9b9ce6d4-2923-4a50-b587-75a0d7b294d1"
+  },
+  {
+    "id": "clayface-celebrity-dirt-2026-5",
+    "series": "Clayface: Celebrity Dirt",
+    "number": "5",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/clayface-celebrity-dirt-2026-5/b0c8291e-5e79-4ad8-956f-a431416ef4ac"
+  },
+  {
+    "id": "the-doom-patrol-2026-3",
+    "series": "The Doom Patrol",
+    "number": "3",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-doom-patrol-2026-3/b6e6229c-fd37-4680-b857-3013831088da"
+  },
+  {
+    "id": "batman-robin-year-one-dynamic-duos-2026-4",
+    "series": "Batman & Robin: Year One – Dynamic Duos",
+    "number": "4",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-robin-year-one-dynamic-duos-2026-4/e3813648-03a4-4ef0-bfd2-209271ddf7ec"
+  },
+  {
+    "id": "bleeding-hearts-2026-9",
+    "series": "Bleeding Hearts",
+    "number": "9",
+    "line": "Vertigo",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/bleeding-hearts-2026-9/07948c0f-ca3b-4a5b-a2b2-57bfb3278193"
+  },
+  {
+    "id": "emperor-aquaman-2025-23",
+    "series": "Emperor Aquaman",
+    "number": "23",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/emperor-aquaman-2025-23/65c3d4bd-231f-437d-95e2-f815af677da6"
+  },
+  {
+    "id": "green-lantern-corps-2025-22",
+    "series": "Green Lantern Corps",
+    "number": "22",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-22/28a89e0b-26d6-4f5d-8829-64c941692a6c"
+  },
+  {
+    "id": "legion-of-super-heroes-2026-3",
+    "series": "Legion of Super-Heroes",
+    "number": "3",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/legion-of-super-heroes-2026-3/0cb7e8e7-a6d2-4b31-9f82-000ecf27e1ab"
+  },
+  {
+    "id": "supergirl-2025-19",
+    "series": "Supergirl",
+    "number": "19",
+    "line": "DC",
+    "print": "2026-11-11",
+    "confirmed": "2026-12-15",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-19/35ec168c-4bda-484f-af8d-9c2aa3a649a7"
+  }
+]

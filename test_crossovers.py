@@ -59,3 +59,33 @@ class Crossovers(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             report=x.discover(self.items,self.orders,lambda url:guide,Path(folder))
         self.assertIn('guideSignature',report['review']['dc-k-o'])
+
+    def test_decisions_survive_repeated_discovery(self):
+        decisions=json.loads((x.ROOT/'review-decisions.json').read_text())
+        issue=next(i for i in self.items if i['id']=='lunar-0526dc0001')
+        other=next(i for i in self.items if i['series']=='Absolute Power')
+        prev={'Lunar: DC K.O.':dict(additional=[issue['id'],other['id']])}
+        def fetch(url):
+            if url==x.GUIDE+'dc-k-o':
+                return b'<span class="role role-core">Core</span><h3>Action Comics #1100</h3>'
+            if url==x.DC+'story-dc-ko':
+                return ('<a href="'+issue['url'].split('.com')[1]+'">').encode()
+            return b''
+        with tempfile.TemporaryDirectory() as folder:
+            d=Path(folder)
+            (d/'2026-07-22.json').write_text(json.dumps(dict(dc=[dict(A=issue['lunar'],B='ACTION COMICS #1100 (DC K.O.)')])))
+            for _ in range(2):
+                prev=x.discover(self.items,self.orders,fetch,d,prev,decisions)['review']
+                self.assertEqual(prev,{'Lunar: DC K.O.':dict(additional=[other['id']])})
+        x.apply(self.items,self.orders)
+        self.assertEqual([(c['event'],c['optional']) for c in [issue]+issue['alsoIn']],
+                         [('Reign of the Superboys',False),('Kingdom of Zod',True)])
+
+    def test_decision_reversal_requires_matching_order(self):
+        first=json.loads((x.ROOT/'review-decisions.json').read_text())[0]
+        history=[first,dict(first,decision='approve',reason='New evidence')]
+        with self.assertRaises(ValueError):
+            x.reviewed_exclusions(self.items,self.orders,history)
+        ko=next(o for o in self.orders if o['name']=='DC K.O.')
+        ko['chapters'].append([first['issue'],'tie-in'])
+        self.assertFalse(x.reviewed_exclusions(self.items,self.orders,history))

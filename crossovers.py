@@ -82,7 +82,28 @@ def fetch_page(url):
 def guide_signature(chapters):
     return hashlib.sha256(json.dumps(chapters).encode()).hexdigest()
 
-def discover(items, orders, download=fetch_page, directory=CACHE, previous=None):
+def reviewed_exclusions(items, orders, decisions):
+    """Replay the editorial log in file order. Later decisions supersede earlier ones."""
+    from datetime import date
+    events = {o['name']:dict(o['chapters']) for o in orders if 'name' in o}
+    ids = {i['id'] for i in items}
+    latest = {}
+    for row in decisions:
+        date.fromisoformat(row['date'])
+        event, issue = row['event'], row['issue']
+        if (event not in events or issue not in ids or not row['reason'].strip()
+                or row['decision'] not in ('approve', 'exclude')):
+            raise ValueError(f'Invalid review decision for {event}, {issue}')
+        latest[event,issue] = row['decision']
+    excluded = collections.defaultdict(set)
+    for (event,issue), decision in latest.items():
+        if (issue in events[event]) != (decision == 'approve'):
+            raise ValueError(f'Review conflicts with reading order for {event}, {issue}')
+        if decision == 'exclude':
+            excluded[event].add(issue)
+    return excluded
+
+def discover(items, orders, download=fetch_page, directory=CACHE, previous=None, decisions=()):
     """An outage must not remove reviewed chapters or stop the weekly issue feed."""
     warnings, proposals = [], {}
     def read(url):
@@ -90,6 +111,7 @@ def discover(items, orders, download=fetch_page, directory=CACHE, previous=None)
             return download(url).decode('utf-8')
         except Exception:
             return ''
+    excluded = reviewed_exclusions(items, orders, decisions)
     slugs = guides(read(INDEX))
     if not slugs:
         warnings.append('Reading guide index unavailable or changed')
@@ -112,6 +134,10 @@ def discover(items, orders, download=fetch_page, directory=CACHE, previous=None)
             continue
         if slug in known:
             reviewed = known[slug]
+            blocked = excluded[reviewed['name']]
+            chapters = [c for c in chapters if c[0] not in blocked]
+            if not chapters:
+                continue
             seen = {i for i,r in reviewed['chapters']}
             additions = [c for c in chapters if c[0] not in seen]
             changed = reviewed.get('guideSignature',guide_signature(chapters)) != guide_signature(chapters)
@@ -126,18 +152,21 @@ def discover(items, orders, download=fetch_page, directory=CACHE, previous=None)
         # before any of these can affect a user's skipped series.
         proposals[slug] = dict(source=GUIDE+slug,proposed=chapters,unmatched=unknown)
     for order in orders:
+        blocked = excluded[order.get('name')]
         if order.get('collection'):
             remote = collection(results[DC+order['collection']],items)
             if not remote:
                 warnings.append('Collection unavailable or unmatched: '+order['collection'])
             else:
-                extra = [i for i in remote if i not in {c[0] for c in order['chapters']}]
+                extra = [i for i in remote if i not in blocked and i not in {c[0] for c in order['chapters']}]
                 if extra:
                     proposals[order['collection']] = dict(source=DC+order['collection'],additional=extra)
         # A reviewed, numbered continuation is published only after it ships.
         for expected in order.get('upcoming',[]):
             ids = resolve(expected,items)
             if not ids:
+                break
+            if ids[0] in blocked:
                 break
             if ids[0] not in labels.get(order['label'],set()):
                 warnings.append('Confirm event label for '+expected)
@@ -148,6 +177,9 @@ def discover(items, orders, download=fetch_page, directory=CACHE, previous=None)
             order['upcoming'] = [t for t in order['upcoming'] if not set(resolve(t,items)) & {c[0] for c in order['chapters']}]
     for label,ids in sorted(labels.items()):
         assigned = {i for o in orders if o.get('label')==label for i,r in o['chapters']}
+        for o in orders:
+            if o.get('label') == label:
+                assigned.update(excluded[o.get('name')])
         extra = sorted(ids-assigned)
         if extra and (assigned or len({lookup[i]['series'] for i in ids})>1 or ' ' in label):
             proposals['Lunar: '+label] = dict(additional=extra)
@@ -186,7 +218,9 @@ def publish(refresh=False):
     orders = json.loads(ORDER_FILE.read_text())
     review_file = ROOT/'crossover-review.json'
     previous = json.loads(review_file.read_text())['review'] if review_file.exists() else {}
-    review = discover(items,orders,previous=previous) if refresh else {}
+    decisions = json.loads((ROOT/'review-decisions.json').read_text())
+    review = discover(items,orders,previous=previous,decisions=decisions) if refresh else {}
+    reviewed_exclusions(items,orders,decisions)
     summary = apply(items,orders)
     validate(items)
     report = json.loads((ROOT/'report.json').read_text())

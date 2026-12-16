@@ -4,15 +4,44 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '0 9 * * 3'
+    - cron: '7 9 * * 3'
       timezone: America/Chicago
+    # Independent UTC checks on Wednesday, including during daylight saving time.
+    - cron: '13 16 * * 3'
+    - cron: '37 20 * * 3'
 concurrency:
   group: catalog-pages
   cancel-in-progress: false
 permissions:
   contents: read
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      refresh: ${{ steps.freshness.outputs.refresh }}
+    steps:
+      - id: freshness
+        name: Check published Wednesday catalog
+        env:
+          TZ: America/Chicago
+        run: |
+          refresh=true
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            url=https://josephsouthern.github.io/dc-pull-box-catalog/report.json
+            if curl -fsSL --max-time 30 --retry 1 "$url?run=$GITHUB_RUN_ID" -o report.json &&
+               jq -e --arg today "$(date +%F)" '
+                 .through == $today and .ultraChecked == $today and
+                 (.weeks | has($today)) and .missingPrevious == []
+               ' report.json; then
+              refresh=false
+              echo "Pages already contains the validated Wednesday catalog." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          fi
+          echo "refresh=$refresh" >> "$GITHUB_OUTPUT"
   build:
+    needs: check
+    if: needs.check.outputs.refresh == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:

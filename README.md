@@ -2,7 +2,7 @@
 
 [Download the catalog](https://josephsouthern.github.io/dc-pull-box-catalog/catalog.json) or read the [coverage report](https://josephsouthern.github.io/dc-pull-box-catalog/report.json).
 
-GitHub Actions refreshes the catalog on Wednesdays at 9 a.m. Chicago time. Use Actions → Publish catalog → Run workflow for an immediate refresh. Pushes to main test and publish the committed snapshot. Failed validation stops deployment and leaves the last good Pages version available.
+GitHub Actions refreshes the catalog on Wednesdays at 9:07 a.m. Chicago time. Two backup checks at 16:13 and 20:37 UTC retry if the published report lacks that Wednesday’s validated update. Scheduled runs can be delayed. Manual runs always refresh. Use Actions → Publish catalog → Run workflow for an immediate refresh. Pushes to main test and publish the committed snapshot. Failed validation stops deployment and leaves the last good Pages version available.
 
 Run locally from this repository with Python 3.8+ and curl.
 

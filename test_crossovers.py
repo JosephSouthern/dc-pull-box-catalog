@@ -47,3 +47,15 @@ class Crossovers(unittest.TestCase):
             for _ in range(2):
                 x.discover(self.items,[order],lambda url:b'',d)
         self.assertEqual(order['chapters'],[[issue['id'],'core']])
+
+    def test_incremental_history(self):
+        prev={'Lunar: DC K.O.':dict(additional=['lunar-0526dc0001'])}
+        with tempfile.TemporaryDirectory() as folder:
+            report=x.discover(self.items,self.orders,lambda url:b'',Path(folder),prev)
+        self.assertEqual(report['review'],prev)
+
+    def test_changed_guide_role(self):
+        guide=b'<span class="role role-tie-in">Tie-in</span><h3>DC K.O. #1</h3>'
+        with tempfile.TemporaryDirectory() as folder:
+            report=x.discover(self.items,self.orders,lambda url:guide,Path(folder))
+        self.assertIn('guideSignature',report['review']['dc-k-o'])

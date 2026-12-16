@@ -1,5 +1,6 @@
 """Discover DC event checklists, resolve issue identities, and publish spoiler-free orders."""
 import collections
+import hashlib
 import subprocess
 import html
 import json
@@ -78,7 +79,10 @@ def tags(items, directory):
 def fetch_page(url):
     return subprocess.check_output(['curl','-fsSL','--max-time','15',url], timeout=20)
 
-def discover(items, orders, download=fetch_page, directory=CACHE):
+def guide_signature(chapters):
+    return hashlib.sha256(json.dumps(chapters).encode()).hexdigest()
+
+def discover(items, orders, download=fetch_page, directory=CACHE, previous=None):
     """An outage must not remove reviewed chapters or stop the weekly issue feed."""
     warnings, proposals = [], {}
     def read(url):
@@ -95,6 +99,11 @@ def discover(items, orders, download=fetch_page, directory=CACHE):
     with ThreadPoolExecutor(max_workers=3) as pool:
         results = dict(zip(urls,pool.map(read,urls)))
     labels = tags(items,directory)
+    # Incremental runners only fetch recent weeks. Keep older unmatched distributor
+    # tags until assigned, or explicitly removed during editorial review.
+    for name,proposal in (previous or {}).items():
+        if name.startswith('Lunar: '):
+            labels[name[7:]].update(set(proposal['additional']) & {i['id'] for i in items})
     lookup = {i['id']:i for i in items}
     for slug in pages:
         chapters, unknown = parse_guide(results[GUIDE+slug],items)
@@ -105,7 +114,12 @@ def discover(items, orders, download=fetch_page, directory=CACHE):
             reviewed = known[slug]
             seen = {i for i,r in reviewed['chapters']}
             additions = [c for c in chapters if c[0] not in seen]
-            if additions or unknown:
+            changed = reviewed.get('guideSignature',guide_signature(chapters)) != guide_signature(chapters)
+            if changed:
+                proposals[slug] = dict(source=GUIDE+slug,proposed=chapters,unmatched=unknown,
+                                       reason='Guide sequence, identities or roles changed',
+                                       guideSignature=guide_signature(chapters))
+            elif additions or unknown:
                 proposals[slug] = dict(source=GUIDE+slug,additional=additions,unmatched=unknown)
             continue
         # A new guide may group issues by title. Require independent order evidence
@@ -170,7 +184,9 @@ def publish(refresh=False):
     from builder import APP,write,validate
     items = json.loads(APP.read_text())
     orders = json.loads(ORDER_FILE.read_text())
-    review = discover(items,orders) if refresh else {}
+    review_file = ROOT/'crossover-review.json'
+    previous = json.loads(review_file.read_text())['review'] if review_file.exists() else {}
+    review = discover(items,orders,previous=previous) if refresh else {}
     summary = apply(items,orders)
     validate(items)
     report = json.loads((ROOT/'report.json').read_text())

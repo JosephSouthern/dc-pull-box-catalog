@@ -213,6 +213,9 @@ def build(today, partial=False, since=START):
         raise ValueError('Refusing incomplete update. Inspect report.json.')
     if not any(i.get('confirmed')==ultra['date'] for i in out):
         raise ValueError('No Ultra matches')
+    from crossovers import apply, ORDER_FILE
+    report['crossovers'] = apply(out,json.loads(ORDER_FILE.read_text()))
+    write(ROOT/'report.json',report)
     write(APP,out)
 
 if __name__ == '__main__':

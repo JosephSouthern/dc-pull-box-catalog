@@ -711,5 +711,11 @@
   ],
   "ultraUnmatched": [
     "dc-finest-hawkman-wings-across-time"
-  ]
+  ],
+  "crossovers": {
+    "events": 13,
+    "issues": 163,
+    "required": 84,
+    "optional": 93
+  }
 }

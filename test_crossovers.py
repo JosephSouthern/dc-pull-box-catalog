@@ -1,0 +1,49 @@
+import copy
+import json
+import tempfile
+import unittest
+from pathlib import Path
+import crossovers as x
+
+class Crossovers(unittest.TestCase):
+    def setUp(self):
+        self.items=json.loads((x.ROOT/'catalog.json').read_text())
+        self.orders=json.loads(x.ORDER_FILE.read_text())
+
+    def test_published(self):
+        baseline=copy.deepcopy(self.items)
+        x.apply(self.items,self.orders)
+        self.assertEqual(self.items,baseline)
+        self.assertTrue(any(i.get('alsoIn') for i in self.items))
+        ko=next(o for o in self.orders if o['name']=='DC K.O.')
+        self.assertEqual([i for i,r in ko['chapters'] if r=='core'],x.resolve('DC K.O. #1–5',self.items))
+
+    def test_bad_identity(self):
+        self.orders[0]['chapters']*=2
+        with self.assertRaises(ValueError):
+            x.apply(self.items,self.orders)
+        self.assertFalse(x.resolve('DC K.O. #1',self.items*2))
+
+    def test_new_guide(self):
+        index=b'<div data-publisher="dc" data-era="dc-all-in"><a href="/dc/example">'
+        guide=b'<span class="role role-core">Core</span><h3>DC K.O. #1</h3>'
+        with tempfile.TemporaryDirectory() as folder:
+            result=x.discover(self.items,[],lambda url:index if url==x.INDEX else guide,Path(folder))
+        self.assertEqual(result['review']['example']['proposed'][0][1],'core')
+
+    def test_offline(self):
+        original=copy.deepcopy(self.orders)
+        with tempfile.TemporaryDirectory() as folder:
+            result=x.discover(self.items,self.orders,lambda url:b'',Path(folder))
+        self.assertTrue(result['warnings'])
+        self.assertEqual(original,self.orders)
+
+    def test_numbered_continuation(self):
+        order=dict(label='TEST EVENT',chapters=[],upcoming=['DC K.O. #1'])
+        issue=next(i for i in self.items if i['series']=='DC K.O.' and i['number']=='1')
+        with tempfile.TemporaryDirectory() as folder:
+            d=Path(folder)
+            (d/'2025-10-08.json').write_text(json.dumps(dict(dc=[dict(A=issue['lunar'],B='DC KO #1 (TEST EVENT)')])))
+            for _ in range(2):
+                x.discover(self.items,[order],lambda url:b'',d)
+        self.assertEqual(order['chapters'],[[issue['id'],'core']])

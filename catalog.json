@@ -10,7 +10,8 @@
     "note": "Suggested start • A new era for DC.",
     "event": "DC All In",
     "order": 2,
-    "optional": false
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "absolute-power-2024-4",
@@ -23,7 +24,8 @@
     "note": "Optional lead-in • Read first if you want the previous event’s finale.",
     "event": "DC All In",
     "order": 1,
-    "optional": true
+    "optional": true,
+    "role": "lead-in"
   },
   {
     "id": "batman-2016-153",
@@ -187,7 +189,11 @@
     "line": "DC",
     "print": "2024-10-09",
     "lunar": "0824DC213",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-3/9caa8166-2992-4231-a0e7-f580172f3165"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-3/9caa8166-2992-4231-a0e7-f580172f3165",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 1,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0824dc125",
@@ -196,7 +202,11 @@
     "line": "DC",
     "print": "2024-10-09",
     "lunar": "0824DC125",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-civil-corps-special-2024-1/9731efbd-318b-4b4b-a041-a9e2d647afca"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-civil-corps-special-2024-1/9731efbd-318b-4b4b-a041-a9e2d647afca",
+    "event": "Green Lantern: Civil Corps",
+    "order": 1,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0724dc184",
@@ -268,7 +278,11 @@
     "line": "DC",
     "print": "2024-10-16",
     "lunar": "0824DC120",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-16/032c45c0-f456-43eb-8904-786ff17431d5"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-16/032c45c0-f456-43eb-8904-786ff17431d5",
+    "event": "Green Lantern: Civil Corps",
+    "order": 2,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0824dc225",
@@ -709,7 +723,11 @@
     "line": "DC",
     "print": "2024-11-13",
     "lunar": "0924DC201",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-4/adc490fb-fbb1-4907-89cd-160cf3973a2a"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-4/adc490fb-fbb1-4907-89cd-160cf3973a2a",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 2,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0924dc116",
@@ -718,7 +736,11 @@
     "line": "DC",
     "print": "2024-11-13",
     "lunar": "0924DC116",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-17/da326f18-8f00-47a4-bee3-ab3d392959c1"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-17/da326f18-8f00-47a4-bee3-ab3d392959c1",
+    "event": "Green Lantern: Civil Corps",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0924dc220",
@@ -1167,7 +1189,11 @@
     "line": "DC",
     "print": "2024-12-11",
     "lunar": "1024DC217",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-5/8dbe2af7-d7b8-4bd6-ae82-c0b4e33dcdb8"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-5/8dbe2af7-d7b8-4bd6-ae82-c0b4e33dcdb8",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-1024dc092",
@@ -1185,7 +1211,11 @@
     "line": "DC",
     "print": "2024-12-11",
     "lunar": "1024DC161",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-18/c200158d-e6ab-442f-833d-e5354e06efe6"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-18/c200158d-e6ab-442f-833d-e5354e06efe6",
+    "event": "Green Lantern: Civil Corps",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0924dc221",
@@ -1671,7 +1701,11 @@
     "line": "DC",
     "print": "2025-01-08",
     "lunar": "1124DC142",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-6/6779995e-ecfb-4a9d-9949-c8651ba33995"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-6/6779995e-ecfb-4a9d-9949-c8651ba33995",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-1124dc067",
@@ -1725,7 +1759,11 @@
     "line": "DC",
     "print": "2025-01-15",
     "lunar": "1124DC119",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-fractured-spectrum-2025-1/26e9e37d-4c8c-43c2-957c-08eb682c1374"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-fractured-spectrum-2025-1/26e9e37d-4c8c-43c2-957c-08eb682c1374",
+    "event": "Green Lantern: Civil Corps",
+    "order": 5,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-1124dc138",
@@ -2120,7 +2158,11 @@
     "line": "DC",
     "print": "2025-02-12",
     "lunar": "1224DC173",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-darkness-and-light-2025-1/799dcc82-e060-4d43-a288-3f5d69fa26af"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-darkness-and-light-2025-1/799dcc82-e060-4d43-a288-3f5d69fa26af",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 5,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1224dc057",
@@ -2542,7 +2584,11 @@
     "line": "DC",
     "print": "2025-03-12",
     "lunar": "0125DC230",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-7/be0d576e-4ae0-47ab-ba59-4ddf9b407870"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-7/be0d576e-4ae0-47ab-ba59-4ddf9b407870",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 6,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0125dc138",
@@ -2766,7 +2812,11 @@
     "line": "DC",
     "print": "2025-03-26",
     "lunar": "0125DC107",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-5/29eb62f0-9991-4885-b6ce-acaf4e578802"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-5/29eb62f0-9991-4885-b6ce-acaf4e578802",
+    "event": "We Are Yesterday",
+    "order": 1,
+    "optional": true,
+    "role": "prologue"
   },
   {
     "id": "lunar-0125dc188",
@@ -2980,7 +3030,11 @@
     "line": "DC",
     "print": "2025-04-09",
     "lunar": "0225DC202",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-2025-8/f81d4ae2-e015-4e55-a67e-04c54419abc8"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-2025-8/f81d4ae2-e015-4e55-a67e-04c54419abc8",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 7,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0225dc189",
@@ -3016,7 +3070,11 @@
     "line": "DC",
     "print": "2025-04-16",
     "lunar": "0225DC066",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batmansuperman-worlds-finest-2022-38/ca69aaea-fc71-4f2a-b851-5233fd21c6a4"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batmansuperman-worlds-finest-2022-38/ca69aaea-fc71-4f2a-b851-5233fd21c6a4",
+    "event": "We Are Yesterday",
+    "order": 2,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0225dc138",
@@ -3034,7 +3092,11 @@
     "line": "DC",
     "print": "2025-04-16",
     "lunar": "0225DC085",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/challengers-of-the-unknown-2024-5/f0c79248-6abc-4311-b94b-368376de889a"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/challengers-of-the-unknown-2024-5/f0c79248-6abc-4311-b94b-368376de889a",
+    "event": "The Omega Act",
+    "order": 1,
+    "optional": true,
+    "role": "lead-in"
   },
   {
     "id": "lunar-0225dc212",
@@ -3177,7 +3239,11 @@
     "line": "DC",
     "print": "2025-04-23",
     "lunar": "0225DC071",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-6/988c52c0-9b98-4ef8-8969-598a3e81c528"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-6/988c52c0-9b98-4ef8-8969-598a3e81c528",
+    "event": "We Are Yesterday",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0225dc225",
@@ -3249,7 +3315,11 @@
     "line": "DC",
     "print": "2025-04-30",
     "lunar": "0225DC077",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batmansuperman-worlds-finest-2025-annual-2025-1/3a07cecb-14b9-4ee3-9cfa-681c22223153"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batmansuperman-worlds-finest-2025-annual-2025-1/3a07cecb-14b9-4ee3-9cfa-681c22223153",
+    "event": "We Are Yesterday",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0225dc167",
@@ -3456,7 +3526,11 @@
     "line": "DC",
     "print": "2025-05-14",
     "lunar": "0325DC188",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-9/08bd8ca6-cd1b-4a41-8a6e-8c8e1538de2e"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-9/08bd8ca6-cd1b-4a41-8a6e-8c8e1538de2e",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 8,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0325dc143",
@@ -3510,7 +3584,11 @@
     "line": "DC",
     "print": "2025-05-21",
     "lunar": "0325DC073",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batmansuperman-worlds-finest-2022-39/9cbff150-da06-4e8c-8f79-3fe2e68044d9"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batmansuperman-worlds-finest-2022-39/9cbff150-da06-4e8c-8f79-3fe2e68044d9",
+    "event": "We Are Yesterday",
+    "order": 5,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0325dc119",
@@ -3653,7 +3731,11 @@
     "line": "DC",
     "print": "2025-05-28",
     "lunar": "0325DC077",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-7/c06da0cd-d183-4d25-9d33-5fd4b2c2aa44"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-7/c06da0cd-d183-4d25-9d33-5fd4b2c2aa44",
+    "event": "We Are Yesterday",
+    "order": 6,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0325dc180",
@@ -3850,7 +3932,11 @@
     "line": "DC",
     "print": "2025-06-11",
     "lunar": "0425DC218",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-10/b8f6dfbd-b7c7-4dc6-bcaf-8dcce8b78490"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-10/b8f6dfbd-b7c7-4dc6-bcaf-8dcce8b78490",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 9,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0425dc195",
@@ -4092,7 +4178,11 @@
     "line": "DC",
     "print": "2025-06-25",
     "lunar": "0425DC089",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-8/5219eae9-f933-4af0-979b-aff0dd4919c5"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-8/5219eae9-f933-4af0-979b-aff0dd4919c5",
+    "event": "We Are Yesterday",
+    "order": 7,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0425dc167",
@@ -4504,7 +4594,11 @@
     "line": "DC",
     "print": "2025-07-23",
     "lunar": "0525DC219",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-2025-11/c3b6567a-09ee-4fda-9da7-5ff25ce03337"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-2025-11/c3b6567a-09ee-4fda-9da7-5ff25ce03337",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 10,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0525dc158",
@@ -4540,7 +4634,11 @@
     "line": "DC",
     "print": "2025-07-23",
     "lunar": "0525DC147",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-25/fbbbceb4-1c46-4d30-8b58-d7bbdf8f50c8"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-25/fbbbceb4-1c46-4d30-8b58-d7bbdf8f50c8",
+    "event": "The Starbreaker Supremacy",
+    "order": 1,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0525dc107",
@@ -4549,7 +4647,19 @@
     "line": "DC",
     "print": "2025-07-23",
     "lunar": "0525DC107",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-9/8ec4902d-466a-4e16-8959-453037094373"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-9/8ec4902d-466a-4e16-8959-453037094373",
+    "event": "We Are Yesterday",
+    "order": 8,
+    "optional": true,
+    "role": "epilogue",
+    "alsoIn": [
+      {
+        "event": "The Omega Act",
+        "order": 5,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0525dc177",
@@ -4576,7 +4686,11 @@
     "line": "DC",
     "print": "2025-07-23",
     "lunar": "0525DC080",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-28/e59ccbab-b2bf-4078-a975-09cbb475c627"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-28/e59ccbab-b2bf-4078-a975-09cbb475c627",
+    "event": "The Omega Act",
+    "order": 2,
+    "optional": true,
+    "role": "lead-in"
   },
   {
     "id": "lunar-0525dc198",
@@ -4620,7 +4734,25 @@
     "line": "DC",
     "print": "2025-07-30",
     "lunar": "0525DC115",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-dark-tomorrow-special-2025-1/f3a63c1c-83f8-449b-baf5-d4f48f66e50c"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-dark-tomorrow-special-2025-1/f3a63c1c-83f8-449b-baf5-d4f48f66e50c",
+    "event": "We Are Yesterday",
+    "order": 9,
+    "optional": true,
+    "role": "epilogue",
+    "alsoIn": [
+      {
+        "event": "The Omega Act",
+        "order": 6,
+        "optional": true,
+        "role": "lead-in"
+      },
+      {
+        "event": "DC K.O.",
+        "order": 3,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0525dc139",
@@ -4808,7 +4940,11 @@
     "line": "DC",
     "print": "2025-08-13",
     "lunar": "0625DC164",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-7/22e3d501-3802-4358-b3d5-0cec31e9edc2"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-7/22e3d501-3802-4358-b3d5-0cec31e9edc2",
+    "event": "The Starbreaker Supremacy",
+    "order": 2,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0525dc241",
@@ -4997,7 +5133,11 @@
     "line": "DC",
     "print": "2025-08-27",
     "lunar": "0625DC159",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-26/02fa5c43-2016-4723-93d0-416c09a15f89"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-26/02fa5c43-2016-4723-93d0-416c09a15f89",
+    "event": "The Starbreaker Supremacy",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0625dc204",
@@ -5033,7 +5173,19 @@
     "line": "DC",
     "print": "2025-08-27",
     "lunar": "0625DC087",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-10/0a2a754c-c21b-4cc3-ba3f-1f763c344bf2"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-10/0a2a754c-c21b-4cc3-ba3f-1f763c344bf2",
+    "event": "The Omega Act",
+    "order": 7,
+    "optional": false,
+    "role": "core",
+    "alsoIn": [
+      {
+        "event": "DC K.O.",
+        "order": 4,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0625dc171",
@@ -5069,7 +5221,11 @@
     "line": "DC",
     "print": "2025-08-27",
     "lunar": "0625DC057",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-29/7796c615-509f-44bb-ae49-c791cd11eded"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-29/7796c615-509f-44bb-ae49-c791cd11eded",
+    "event": "The Omega Act",
+    "order": 3,
+    "optional": true,
+    "role": "lead-in"
   },
   {
     "id": "lunar-0625dc152",
@@ -5265,7 +5421,11 @@
     "line": "DC",
     "print": "2025-09-10",
     "lunar": "0725DC174",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-8/9df9d000-6c2e-43a5-bdc8-ee8b180477e8"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-8/9df9d000-6c2e-43a5-bdc8-ee8b180477e8",
+    "event": "The Starbreaker Supremacy",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0725dc016",
@@ -5389,7 +5549,19 @@
     "line": "DC",
     "print": "2025-09-17",
     "lunar": "0725DC151",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-27/3d851e7c-8d03-429b-95ee-7d38bd708c57"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-27/3d851e7c-8d03-429b-95ee-7d38bd708c57",
+    "event": "The Omega Act",
+    "order": 9,
+    "optional": true,
+    "role": "lead-in",
+    "alsoIn": [
+      {
+        "event": "DC K.O.",
+        "order": 6,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0725dc037",
@@ -5416,7 +5588,11 @@
     "line": "DC",
     "print": "2025-09-24",
     "lunar": "0625DC207",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-2025-12/35f9d1fc-4ca9-4257-a392-668de4c74931"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-vs-vampires-world-war-v-2024-2025-12/35f9d1fc-4ca9-4257-a392-668de4c74931",
+    "event": "DC vs. Vampires: World War V (from #3)",
+    "order": 11,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0725dc107",
@@ -5443,7 +5619,11 @@
     "line": "DC",
     "print": "2025-09-24",
     "lunar": "0725DC182",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-27/23af177f-1d58-4837-b676-8199d8573d38"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-27/23af177f-1d58-4837-b676-8199d8573d38",
+    "event": "The Starbreaker Supremacy",
+    "order": 5,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0725dc139",
@@ -5470,7 +5650,19 @@
     "line": "DC",
     "print": "2025-09-24",
     "lunar": "0725DC091",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-11/0034be3b-7f4d-487e-9b96-8043b8654713"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-11/0034be3b-7f4d-487e-9b96-8043b8654713",
+    "event": "The Omega Act",
+    "order": 8,
+    "optional": false,
+    "role": "core",
+    "alsoIn": [
+      {
+        "event": "DC K.O.",
+        "order": 5,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0725dc194",
@@ -5497,7 +5689,19 @@
     "line": "DC",
     "print": "2025-09-24",
     "lunar": "0725DC051",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-30/18bdc75c-fee2-4e0c-af0b-605de839a00e"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-30/18bdc75c-fee2-4e0c-af0b-605de839a00e",
+    "event": "The Omega Act",
+    "order": 4,
+    "optional": true,
+    "role": "lead-in",
+    "alsoIn": [
+      {
+        "event": "DC K.O.",
+        "order": 2,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0725dc063",
@@ -5632,7 +5836,19 @@
     "line": "DC",
     "print": "2025-10-01",
     "lunar": "0825DC0014",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-the-omega-act-special-2025-1/94acc609-1157-4642-a802-53e3b22256d5"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-the-omega-act-special-2025-1/94acc609-1157-4642-a802-53e3b22256d5",
+    "event": "The Omega Act",
+    "order": 10,
+    "optional": false,
+    "role": "core",
+    "alsoIn": [
+      {
+        "event": "DC K.O.",
+        "order": 7,
+        "optional": true,
+        "role": "prologue"
+      }
+    ]
   },
   {
     "id": "lunar-0825dc0102",
@@ -5728,7 +5944,11 @@
     "line": "DC",
     "print": "2025-10-08",
     "lunar": "0825DC0001",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-1/e42ba179-9218-400a-a2aa-909e30258f09"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-1/e42ba179-9218-400a-a2aa-909e30258f09",
+    "event": "DC K.O.",
+    "order": 8,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0825dc0190",
@@ -5737,7 +5957,11 @@
     "line": "DC",
     "print": "2025-10-08",
     "lunar": "0825DC0190",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-9/0fc2b404-f84d-4f6c-8fc0-63b7af371f29"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-9/0fc2b404-f84d-4f6c-8fc0-63b7af371f29",
+    "event": "The Starbreaker Supremacy",
+    "order": 6,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0825dc0144",
@@ -5853,7 +6077,11 @@
     "line": "DC",
     "print": "2025-10-15",
     "lunar": "0825DC0032",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-28/10665ae5-593c-4699-8fbd-aeedcebda3e7"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-28/10665ae5-593c-4699-8fbd-aeedcebda3e7",
+    "event": "DC K.O.",
+    "order": 9,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0825dc0159",
@@ -5898,7 +6126,11 @@
     "line": "DC",
     "print": "2025-10-22",
     "lunar": "0825DC0186",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-28/b1c20ee5-697c-4424-8f12-e80d9d24ce22"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-28/b1c20ee5-697c-4424-8f12-e80d9d24ce22",
+    "event": "The Starbreaker Supremacy",
+    "order": 7,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-0825dc0205",
@@ -5934,7 +6166,11 @@
     "line": "DC",
     "print": "2025-10-22",
     "lunar": "0825DC0019",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-12/b03a8be3-d38a-48d3-a096-90dba787027c"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-12/b03a8be3-d38a-48d3-a096-90dba787027c",
+    "event": "DC K.O.",
+    "order": 12,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0725dc198",
@@ -5952,7 +6188,11 @@
     "line": "DC",
     "print": "2025-10-22",
     "lunar": "0825DC0024",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-31/9e97b44f-d902-49bf-bb0c-8b4094448d05"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-31/9e97b44f-d902-49bf-bb0c-8b4094448d05",
+    "event": "DC K.O.",
+    "order": 10,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0825dc0029",
@@ -5961,7 +6201,11 @@
     "line": "DC",
     "print": "2025-10-22",
     "lunar": "0825DC0029",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-26/30e64d59-8b4e-49d9-b03d-7afb5020950d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-26/30e64d59-8b4e-49d9-b03d-7afb5020950d",
+    "event": "DC K.O.",
+    "order": 11,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0825dc0042",
@@ -6069,7 +6313,11 @@
     "line": "DC",
     "print": "2025-11-05",
     "lunar": "0925DC0033",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-1/afa82bf8-6dbe-45a2-9563-59c34400aee4"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-1/afa82bf8-6dbe-45a2-9563-59c34400aee4",
+    "event": "DC K.O.",
+    "order": 13,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0925dc0180",
@@ -6131,7 +6379,11 @@
     "line": "DC",
     "print": "2025-11-12",
     "lunar": "0925DC0151",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-11/adf49b9d-90d6-491a-8411-c38e491b96b6"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-11/adf49b9d-90d6-491a-8411-c38e491b96b6",
+    "event": "DC K.O.",
+    "order": 14,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0525dc001",
@@ -6202,7 +6454,11 @@
     "line": "DC",
     "print": "2025-11-12",
     "lunar": "0825DC0173",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/mr-terrific-year-one-2025-6/0f7e20ae-901b-451d-b2d5-baff565a6dce"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/mr-terrific-year-one-2025-6/0f7e20ae-901b-451d-b2d5-baff565a6dce",
+    "event": "DC K.O.",
+    "order": 1,
+    "optional": true,
+    "role": "lead-in"
   },
   {
     "id": "lunar-0825dc0107",
@@ -6310,7 +6566,11 @@
     "line": "DC",
     "print": "2025-11-19",
     "lunar": "0925DC0050",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-29/c693ca5a-8cec-4388-b30d-3516a55519cb"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-29/c693ca5a-8cec-4388-b30d-3516a55519cb",
+    "event": "DC K.O.",
+    "order": 15,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0925dc0131",
@@ -6355,7 +6615,11 @@
     "line": "DC",
     "print": "2025-11-26",
     "lunar": "0925DC0022",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-2/1c0fa7f2-11a7-42e0-9a89-fcb73ab9bdcf"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-2/1c0fa7f2-11a7-42e0-9a89-fcb73ab9bdcf",
+    "event": "DC K.O.",
+    "order": 16,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0925dc0182",
@@ -6418,7 +6682,11 @@
     "line": "DC",
     "print": "2025-11-26",
     "lunar": "0925DC0042",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-13/365936f8-3a74-4236-94bc-4605a9627727"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-13/365936f8-3a74-4236-94bc-4605a9627727",
+    "event": "DC K.O.",
+    "order": 19,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0925dc0176",
@@ -6436,7 +6704,11 @@
     "line": "DC",
     "print": "2025-11-26",
     "lunar": "0925DC0037",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-32/9f5a4a01-63d6-4a16-ae54-dc2f38423237"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-32/9f5a4a01-63d6-4a16-ae54-dc2f38423237",
+    "event": "DC K.O.",
+    "order": 17,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0925dc0047",
@@ -6445,7 +6717,11 @@
     "line": "DC",
     "print": "2025-11-26",
     "lunar": "0925DC0047",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-27/967d5cfd-1253-4325-8d93-7ccb72d91066"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-27/967d5cfd-1253-4325-8d93-7ccb72d91066",
+    "event": "DC K.O.",
+    "order": 18,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0825dc0163",
@@ -6517,7 +6793,11 @@
     "line": "DC",
     "print": "2025-12-03",
     "lunar": "1025DC0001",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-superman-vs-captain-atom-2025-1/172f23e7-74fe-4e04-878f-02b01f44740d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-superman-vs-captain-atom-2025-1/172f23e7-74fe-4e04-878f-02b01f44740d",
+    "event": "DC K.O.",
+    "order": 21,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0041",
@@ -6526,7 +6806,11 @@
     "line": "DC",
     "print": "2025-12-03",
     "lunar": "1025DC0041",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-2/2aa61a64-6b08-4c2e-8780-1ead14087c7c"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-2/2aa61a64-6b08-4c2e-8780-1ead14087c7c",
+    "event": "DC K.O.",
+    "order": 20,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0168",
@@ -6570,7 +6854,11 @@
     "line": "Absolute Universe",
     "print": "2025-12-10",
     "lunar": "1025DC0050",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-batman-2024-15/104df55e-0743-4101-ab64-618be3b24f72"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-batman-2024-15/104df55e-0743-4101-ab64-618be3b24f72",
+    "event": "The Mark of Hecate",
+    "order": 1,
+    "optional": true,
+    "role": "lead-in"
   },
   {
     "id": "lunar-1025dc0119",
@@ -6588,7 +6876,11 @@
     "line": "DC",
     "print": "2025-12-10",
     "lunar": "1025DC0006",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-12/eee9e237-760b-49a6-949b-2ece939af5f1"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-12/eee9e237-760b-49a6-949b-2ece939af5f1",
+    "event": "DC K.O.",
+    "order": 22,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0096",
@@ -6623,7 +6915,11 @@
     "line": "DC",
     "print": "2025-12-10",
     "lunar": "1025DC0010",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-wonder-woman-vs-lobo-2025-1/c688a969-0933-4bcc-9b47-41e024c64d2b"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-wonder-woman-vs-lobo-2025-1/c688a969-0933-4bcc-9b47-41e024c64d2b",
+    "event": "DC K.O.",
+    "order": 23,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0155",
@@ -6686,7 +6982,11 @@
     "line": "DC",
     "print": "2025-12-17",
     "lunar": "1025DC0020",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-harley-quinn-vs-zatanna-2025-1/8e7d8858-e2a9-4a66-a490-c042f3fdd39a"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-harley-quinn-vs-zatanna-2025-1/8e7d8858-e2a9-4a66-a490-c042f3fdd39a",
+    "event": "DC K.O.",
+    "order": 25,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0087",
@@ -6731,7 +7031,11 @@
     "line": "DC",
     "print": "2025-12-17",
     "lunar": "1025DC0015",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-30/472d4f57-492c-4853-9ebb-90d42be8aea2"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-30/472d4f57-492c-4853-9ebb-90d42be8aea2",
+    "event": "DC K.O.",
+    "order": 24,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0135",
@@ -6767,7 +7071,11 @@
     "line": "Absolute Universe",
     "print": "2025-12-24",
     "lunar": "1025DC0060",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-wonder-woman-2024-15/f9dcc1f2-cce1-4567-afd0-f2451e9cb36a"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-wonder-woman-2024-15/f9dcc1f2-cce1-4567-afd0-f2451e9cb36a",
+    "event": "The Mark of Hecate",
+    "order": 2,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-1025dc0173",
@@ -6785,7 +7093,11 @@
     "line": "DC",
     "print": "2025-12-24",
     "lunar": "1025DC0036",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-red-hood-vs-joker-2025-1/26c550c6-ec8b-4a6b-84e4-ff48123bf73d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-red-hood-vs-joker-2025-1/26c550c6-ec8b-4a6b-84e4-ff48123bf73d",
+    "event": "DC K.O.",
+    "order": 28,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0122",
@@ -6857,7 +7169,11 @@
     "line": "DC",
     "print": "2025-12-24",
     "lunar": "1025DC0045",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-14/cf502a28-e653-4a96-bd41-cb3fdd17d2f3"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-14/cf502a28-e653-4a96-bd41-cb3fdd17d2f3",
+    "event": "DC K.O.",
+    "order": 29,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0164",
@@ -6875,7 +7191,11 @@
     "line": "DC",
     "print": "2025-12-24",
     "lunar": "1025DC0030",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-33/0e159506-f3f7-45a4-bb6c-65b361beb85e"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-33/0e159506-f3f7-45a4-bb6c-65b361beb85e",
+    "event": "DC K.O.",
+    "order": 27,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1025dc0025",
@@ -6884,7 +7204,11 @@
     "line": "DC",
     "print": "2025-12-24",
     "lunar": "1025DC0025",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-28/010ed4e3-0ab6-4c14-b808-edc6656e71ca"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-28/010ed4e3-0ab6-4c14-b808-edc6656e71ca",
+    "event": "DC K.O.",
+    "order": 26,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0925dc0135",
@@ -6973,7 +7297,11 @@
     "line": "DC",
     "print": "2026-01-07",
     "lunar": "1125DC0012",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-3/43901379-b7e4-4279-b89b-6a8a0fa56e97"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-3/43901379-b7e4-4279-b89b-6a8a0fa56e97",
+    "event": "DC K.O.",
+    "order": 30,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0146",
@@ -7017,7 +7345,11 @@
     "line": "DC",
     "print": "2026-01-14",
     "lunar": "1125DC0156",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-13/04c88070-5660-42ed-b9c8-e1c10b779934"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-13/04c88070-5660-42ed-b9c8-e1c10b779934",
+    "event": "DC K.O.",
+    "order": 32,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0087",
@@ -7043,7 +7375,11 @@
     "line": "DC",
     "print": "2026-01-14",
     "lunar": "1125DC0001",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-3/20985dc7-4f09-42bc-bd06-4eb37bce460d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-3/20985dc7-4f09-42bc-bd06-4eb37bce460d",
+    "event": "DC K.O.",
+    "order": 31,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-1125dc0152",
@@ -7097,7 +7433,11 @@
     "line": "DC",
     "print": "2026-01-21",
     "lunar": "1125DC0040",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-green-lantern-galactic-slam-2026-1/eb617a32-3027-44bd-b2da-2a86d98073fb"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-green-lantern-galactic-slam-2026-1/eb617a32-3027-44bd-b2da-2a86d98073fb",
+    "event": "DC K.O.",
+    "order": 33,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0080",
@@ -7124,7 +7464,11 @@
     "line": "DC",
     "print": "2026-01-21",
     "lunar": "1125DC0037",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-31/f6ef8d78-16d7-48d9-a8b9-87a7da1487f8"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-31/f6ef8d78-16d7-48d9-a8b9-87a7da1487f8",
+    "event": "DC K.O.",
+    "order": 34,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0135",
@@ -7142,7 +7486,11 @@
     "line": "Absolute Universe",
     "print": "2026-01-28",
     "lunar": "1125DC0045",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-batman-2024-16/cd9804e9-1929-4bda-a463-bc4a04dd3baf"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-batman-2024-16/cd9804e9-1929-4bda-a463-bc4a04dd3baf",
+    "event": "The Mark of Hecate",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-1125dc0059",
@@ -7178,7 +7526,11 @@
     "line": "DC",
     "print": "2026-01-28",
     "lunar": "1125DC0016",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-the-kids-are-all-fight-special-2026-1/97e025a9-8720-4241-bb5d-a9d3f98b65ee"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-the-kids-are-all-fight-special-2026-1/97e025a9-8720-4241-bb5d-a9d3f98b65ee",
+    "event": "DC K.O.",
+    "order": 35,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0169",
@@ -7241,7 +7593,11 @@
     "line": "DC",
     "print": "2026-01-28",
     "lunar": "1125DC0027",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-15/f5f360c8-eeaf-48ee-883f-771180d30b7a"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-15/f5f360c8-eeaf-48ee-883f-771180d30b7a",
+    "event": "DC K.O.",
+    "order": 36,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0021",
@@ -7250,7 +7606,11 @@
     "line": "DC",
     "print": "2026-01-28",
     "lunar": "1125DC0021",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-34/4ae59023-e09e-4890-9acb-42290ba86f2d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-34/4ae59023-e09e-4890-9acb-42290ba86f2d",
+    "event": "DC K.O.",
+    "order": 37,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0034",
@@ -7259,7 +7619,11 @@
     "line": "DC",
     "print": "2026-01-28",
     "lunar": "1125DC0034",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-29/786cf38e-4809-4dd3-8e6f-058653e790b3"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-29/786cf38e-4809-4dd3-8e6f-058653e790b3",
+    "event": "DC K.O.",
+    "order": 38,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1225dc0098",
@@ -7313,7 +7677,11 @@
     "line": "DC",
     "print": "2026-02-04",
     "lunar": "1225DC0036",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-boss-battle-2026-1/419497c7-bf8a-459c-a2bb-42bdccb9ceae"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-boss-battle-2026-1/419497c7-bf8a-459c-a2bb-42bdccb9ceae",
+    "event": "DC K.O.",
+    "order": 39,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1225dc0044",
@@ -7322,7 +7690,11 @@
     "line": "DC",
     "print": "2026-02-04",
     "lunar": "1225DC0044",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-4/15479e95-3e25-499f-b6f7-08bf4a8d4304"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-knightfight-2025-4/15479e95-3e25-499f-b6f7-08bf4a8d4304",
+    "event": "DC K.O.",
+    "order": 40,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1225dc0258",
@@ -7383,7 +7755,11 @@
     "number": "1",
     "line": "Absolute Universe",
     "print": "2026-02-11",
-    "lunar": "1225DC0082"
+    "lunar": "1225DC0082",
+    "event": "The Mark of Hecate",
+    "order": 4,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-1225dc0138",
@@ -7410,7 +7786,11 @@
     "line": "DC",
     "print": "2026-02-11",
     "lunar": "1225DC0167",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-14/e0f34f0e-bc54-4dbd-a2bb-fb1abf2d9a98"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/aquaman-2025-14/e0f34f0e-bc54-4dbd-a2bb-fb1abf2d9a98",
+    "event": "DC K.O.",
+    "order": 42,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1225dc0113",
@@ -7445,7 +7825,11 @@
     "line": "DC",
     "print": "2026-02-11",
     "lunar": "1225DC0025",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-4/04cd0b51-35d3-4251-a4c0-6b91b215e8c6"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-4/04cd0b51-35d3-4251-a4c0-6b91b215e8c6",
+    "event": "DC K.O.",
+    "order": 41,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-1225dc0181",
@@ -7454,7 +7838,11 @@
     "line": "DC",
     "print": "2026-02-11",
     "lunar": "1225DC0181",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-13/5ad4fc91-4c3e-4c73-8b21-0bfebe920a91"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-13/5ad4fc91-4c3e-4c73-8b21-0bfebe920a91",
+    "event": "DC K.O.",
+    "order": 57,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-1125dc0173",
@@ -7561,7 +7949,11 @@
     "line": "DC",
     "print": "2026-02-18",
     "lunar": "1225DC0064",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-32/b3aadf6a-204a-4a4a-ade8-277820b08ec4"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/titans-2023-32/b3aadf6a-204a-4a4a-ade8-277820b08ec4",
+    "event": "DC K.O.",
+    "order": 43,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1225dc0159",
@@ -7624,7 +8016,11 @@
     "line": "DC",
     "print": "2026-02-25",
     "lunar": "1225DC0054",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-16/914200fa-fcaf-4eb7-9144-782bf3b55988"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-16/914200fa-fcaf-4eb7-9144-782bf3b55988",
+    "event": "DC K.O.",
+    "order": 44,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1125dc0165",
@@ -7651,7 +8047,11 @@
     "line": "DC",
     "print": "2026-02-25",
     "lunar": "1225DC0048",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-35/856eb258-ef0a-4530-a499-557f1a14757d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-35/856eb258-ef0a-4530-a499-557f1a14757d",
+    "event": "DC K.O.",
+    "order": 45,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1225dc0196",
@@ -7669,7 +8069,11 @@
     "line": "DC",
     "print": "2026-02-25",
     "lunar": "1225DC0061",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-30/ec9d4216-c55e-423b-a6db-4f95d27fc4a1"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-30/ec9d4216-c55e-423b-a6db-4f95d27fc4a1",
+    "event": "DC K.O.",
+    "order": 46,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-1225dc0019",
@@ -7741,7 +8145,11 @@
     "line": "DC",
     "print": "2026-03-04",
     "lunar": "0126DC0048",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-5/5d5ec194-0571-48e6-9d60-66f3571b82a0"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-ko-2025-5/5d5ec194-0571-48e6-9d60-66f3571b82a0",
+    "event": "DC K.O.",
+    "order": 47,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0126dc0231",
@@ -7795,7 +8203,11 @@
     "line": "DC",
     "print": "2026-03-11",
     "lunar": "0126DC0167",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1096/10509a79-37fa-4376-8135-2c6e2ba17821"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1096/10509a79-37fa-4376-8135-2c6e2ba17821",
+    "event": "Reign of the Superboys",
+    "order": 1,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0126dc0094",
@@ -7831,7 +8243,11 @@
     "line": "DC",
     "print": "2026-03-11",
     "lunar": "0126DC0226",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-14/36926388-2fac-4120-b6b3-fa931504085e"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-14/36926388-2fac-4120-b6b3-fa931504085e",
+    "event": "DC K.O.",
+    "order": 58,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-0126dc0148",
@@ -7858,7 +8274,11 @@
     "line": "DC",
     "print": "2026-03-11",
     "lunar": "0126DC0173",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-11/235553e9-a253-4e34-8360-8e2ee61776a9"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-11/235553e9-a253-4e34-8360-8e2ee61776a9",
+    "event": "Reign of the Superboys",
+    "order": 2,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0126dc0076",
@@ -7921,7 +8341,11 @@
     "line": "DC",
     "print": "2026-03-18",
     "lunar": "0126DC0027",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/lobo-2026-1/a6b95b15-f2c9-4771-98ec-0a02d5601e00"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/lobo-2026-1/a6b95b15-f2c9-4771-98ec-0a02d5601e00",
+    "event": "DC K.O.",
+    "order": 56,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-0126dc0220",
@@ -7930,7 +8354,11 @@
     "line": "DC",
     "print": "2026-03-18",
     "lunar": "0126DC0220",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/new-titans-2023-33/b25edab6-0fbb-4bae-bc40-0a8816693535"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/new-titans-2023-33/b25edab6-0fbb-4bae-bc40-0a8816693535",
+    "event": "DC K.O.",
+    "order": 49,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-0126dc0162",
@@ -7948,7 +8376,11 @@
     "line": "DC",
     "print": "2026-03-18",
     "lunar": "0126DC0189",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-11/c9f888ca-3bc4-4451-9b5f-5f7cb4362664"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-11/c9f888ca-3bc4-4451-9b5f-5f7cb4362664",
+    "event": "Reign of the Superboys",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0126dc0116",
@@ -8011,7 +8443,11 @@
     "line": "DC",
     "print": "2026-03-25",
     "lunar": "0126DC0134",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/harley-quinn-2021-60/3f89d82e-6ffb-4ba2-aa15-8a7e6d268ff7"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/harley-quinn-2021-60/3f89d82e-6ffb-4ba2-aa15-8a7e6d268ff7",
+    "event": "DC K.O.",
+    "order": 55,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-0126dc0212",
@@ -8020,7 +8456,19 @@
     "line": "DC",
     "print": "2026-03-25",
     "lunar": "0126DC0212",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-17/006d4ca9-425d-462e-8ffd-914d932a8bf3"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-17/006d4ca9-425d-462e-8ffd-914d932a8bf3",
+    "event": "DC K.O.",
+    "order": 48,
+    "optional": true,
+    "role": "epilogue",
+    "alsoIn": [
+      {
+        "event": "Villain Amnesty",
+        "order": 1,
+        "optional": true,
+        "role": "prologue"
+      }
+    ]
   },
   {
     "id": "lunar-0126dc0181",
@@ -8029,7 +8477,19 @@
     "line": "DC",
     "print": "2026-03-25",
     "lunar": "0126DC0181",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-36/1d5e817c-380a-4927-8ef5-114a3b27c35f"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-36/1d5e817c-380a-4927-8ef5-114a3b27c35f",
+    "event": "Reign of the Superboys",
+    "order": 4,
+    "optional": false,
+    "role": "core",
+    "alsoIn": [
+      {
+        "event": "DC K.O.",
+        "order": 52,
+        "optional": true,
+        "role": "epilogue"
+      }
+    ]
   },
   {
     "id": "lunar-0126dc0206",
@@ -8155,7 +8615,11 @@
     "line": "DC",
     "print": "2026-04-08",
     "lunar": "0226DC0095",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1097/811915cc-5239-4760-9915-492b77957989"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1097/811915cc-5239-4760-9915-492b77957989",
+    "event": "Reign of the Superboys",
+    "order": 5,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0226dc0183",
@@ -8200,7 +8664,11 @@
     "line": "DC",
     "print": "2026-04-08",
     "lunar": "0226DC0089",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-12/9e7b999a-06e2-4406-acc1-2f1ccad4f0e6"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-12/9e7b999a-06e2-4406-acc1-2f1ccad4f0e6",
+    "event": "Reign of the Superboys",
+    "order": 6,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0226dc0008",
@@ -8290,7 +8758,11 @@
     "line": "DC",
     "print": "2026-04-15",
     "lunar": "0226DC0172",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/new-titans-2023-34/79e8b519-72bf-4f03-b4bc-11030808e5f2"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/new-titans-2023-34/79e8b519-72bf-4f03-b4bc-11030808e5f2",
+    "event": "DC K.O.",
+    "order": 50,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-0226dc0065",
@@ -8308,7 +8780,11 @@
     "line": "DC",
     "print": "2026-04-15",
     "lunar": "0226DC0084",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-12/f4f796c5-61ea-4479-989f-5a5e26e82fa5"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-12/f4f796c5-61ea-4479-989f-5a5e26e82fa5",
+    "event": "Reign of the Superboys",
+    "order": 7,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0226dc0112",
@@ -8380,7 +8856,19 @@
     "line": "DC",
     "print": "2026-04-22",
     "lunar": "0226DC0099",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-18/d3485326-d065-4129-816c-4901ce294ebb"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-18/d3485326-d065-4129-816c-4901ce294ebb",
+    "event": "Villain Amnesty",
+    "order": 2,
+    "optional": false,
+    "role": "core",
+    "alsoIn": [
+      {
+        "event": "DC K.O.",
+        "order": 53,
+        "optional": true,
+        "role": "epilogue"
+      }
+    ]
   },
   {
     "id": "lunar-0226dc0078",
@@ -8389,7 +8877,11 @@
     "line": "DC",
     "print": "2026-04-22",
     "lunar": "0226DC0078",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-37/fcca99bd-5c8b-4343-9ebc-2f3b1c15a9d4"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-37/fcca99bd-5c8b-4343-9ebc-2f3b1c15a9d4",
+    "event": "Reign of the Superboys",
+    "order": 8,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0226dc0159",
@@ -8559,7 +9051,11 @@
     "line": "DC",
     "print": "2026-05-13",
     "lunar": "0326DC0126",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1098/d3acc763-9b4e-4f2f-8fb5-40dcecb5353d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1098/d3acc763-9b4e-4f2f-8fb5-40dcecb5353d",
+    "event": "Reign of the Superboys",
+    "order": 9,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0326dc0042",
@@ -8604,7 +9100,11 @@
     "line": "DC",
     "print": "2026-05-13",
     "lunar": "0326DC0129",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-13/cd9fd0f9-e4c9-4217-8bcb-67922c914825"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-13/cd9fd0f9-e4c9-4217-8bcb-67922c914825",
+    "event": "Reign of the Superboys",
+    "order": 10,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0326dc0065",
@@ -8694,7 +9194,11 @@
     "line": "DC",
     "print": "2026-05-20",
     "lunar": "0326DC0141",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/new-titans-2023-35/bd5b214b-553f-4e22-b9a2-6e7cb5ecbe78"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/new-titans-2023-35/bd5b214b-553f-4e22-b9a2-6e7cb5ecbe78",
+    "event": "DC K.O.",
+    "order": 51,
+    "optional": true,
+    "role": "epilogue"
   },
   {
     "id": "lunar-0326dc0086",
@@ -8721,7 +9225,11 @@
     "line": "DC",
     "print": "2026-05-20",
     "lunar": "0326DC0133",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-13/11f2c78a-0f97-4f01-afb3-2d6be5264eb1"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-13/11f2c78a-0f97-4f01-afb3-2d6be5264eb1",
+    "event": "Reign of the Superboys",
+    "order": 11,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0326dc0097",
@@ -8793,7 +9301,11 @@
     "line": "DC",
     "print": "2026-05-27",
     "lunar": "0326DC0102",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-19/ab01e40d-a56d-4ac4-b7e0-cea0854b788b"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-19/ab01e40d-a56d-4ac4-b7e0-cea0854b788b",
+    "event": "Villain Amnesty",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0326dc0119",
@@ -8802,7 +9314,11 @@
     "line": "DC",
     "print": "2026-05-27",
     "lunar": "0326DC0119",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-38/3856b09a-f76d-402d-b8ce-4e1dd35ee509"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-38/3856b09a-f76d-402d-b8ce-4e1dd35ee509",
+    "event": "Reign of the Superboys",
+    "order": 12,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0326dc0165",
@@ -8936,7 +9452,11 @@
     "line": "DC",
     "print": "2026-06-03",
     "lunar": "0426DC0095",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-45/9d7cd607-6ec4-4ea6-bcd4-5973242882db"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-45/9d7cd607-6ec4-4ea6-bcd4-5973242882db",
+    "event": "Batman: Bad Seeds",
+    "order": 1,
+    "optional": true,
+    "role": "prologue"
   },
   {
     "id": "lunar-0426dc0025",
@@ -8963,7 +9483,11 @@
     "line": "DC",
     "print": "2026-06-10",
     "lunar": "0426DC0010",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1099/36dd2ab2-a141-4d77-bfea-3b10cdf3903e"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1099/36dd2ab2-a141-4d77-bfea-3b10cdf3903e",
+    "event": "Reign of the Superboys",
+    "order": 13,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0426dc0051",
@@ -9026,7 +9550,11 @@
     "line": "DC",
     "print": "2026-06-10",
     "lunar": "0426DC0005",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-14/bedc6d5b-4122-4af4-aa11-76ababe854b6"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-14/bedc6d5b-4122-4af4-aa11-76ababe854b6",
+    "event": "Reign of the Superboys",
+    "order": 14,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0426dc0055",
@@ -9170,7 +9698,11 @@
     "line": "DC",
     "print": "2026-06-17",
     "lunar": "0426DC0020",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-14/79cadc7e-aaac-4775-b04e-5b153a5c1bc1"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-14/79cadc7e-aaac-4775-b04e-5b153a5c1bc1",
+    "event": "Reign of the Superboys",
+    "order": 15,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0426dc0077",
@@ -9251,7 +9783,11 @@
     "line": "DC",
     "print": "2026-06-24",
     "lunar": "0426DC0126",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-20/ec2dd229-2827-42a4-901c-8fca8d414171"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-20/ec2dd229-2827-42a4-901c-8fca8d414171",
+    "event": "Villain Amnesty",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0426dc0001",
@@ -9269,7 +9805,11 @@
     "line": "DC",
     "print": "2026-06-24",
     "lunar": "0426DC0014",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-39/500bddcc-1516-4ca9-ac9b-afca6dcb2d42"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-39/500bddcc-1516-4ca9-ac9b-afca6dcb2d42",
+    "event": "Reign of the Superboys",
+    "order": 16,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0426dc0187",
@@ -9429,7 +9969,11 @@
     "line": "DC",
     "print": "2026-07-01",
     "lunar": "0526DC0088",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-46/1150cd45-a5f1-4576-8e5d-aa4f11b087d1"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-46/1150cd45-a5f1-4576-8e5d-aa4f11b087d1",
+    "event": "Batman: Bad Seeds",
+    "order": 2,
+    "optional": true,
+    "role": "prologue"
   },
   {
     "id": "lunar-0526dc0178",
@@ -9510,7 +10054,11 @@
     "line": "DC",
     "print": "2026-07-08",
     "lunar": "0526DC0120",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-15/075b1f79-ecbc-477e-b220-b23899714376"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-15/075b1f79-ecbc-477e-b220-b23899714376",
+    "event": "Reign of the Superboys",
+    "order": 17,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0526dc0064",
@@ -9627,7 +10175,11 @@
     "line": "DC",
     "print": "2026-07-15",
     "lunar": "0526DC0117",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-15/e59b2809-2a8e-45a2-aed1-0d763b709dc7"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-15/e59b2809-2a8e-45a2-aed1-0d763b709dc7",
+    "event": "Reign of the Superboys",
+    "order": 18,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0526dc0130",
@@ -9663,7 +10215,19 @@
     "line": "DC",
     "print": "2026-07-22",
     "lunar": "0526DC0001",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1100/0371acda-85c5-4943-bc35-95d7cdfb811f"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1100/0371acda-85c5-4943-bc35-95d7cdfb811f",
+    "event": "Reign of the Superboys",
+    "order": 20,
+    "optional": false,
+    "role": "core",
+    "alsoIn": [
+      {
+        "event": "Kingdom of Zod",
+        "order": 2,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0526dc0177",
@@ -9707,7 +10271,11 @@
     "line": "DC",
     "print": "2026-07-22",
     "lunar": "0526DC0135",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-21/5f4640a6-e15e-4677-960a-7627ce663ddc"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-21/5f4640a6-e15e-4677-960a-7627ce663ddc",
+    "event": "Villain Amnesty",
+    "order": 5,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0526dc0125",
@@ -9716,7 +10284,19 @@
     "line": "DC",
     "print": "2026-07-22",
     "lunar": "0526DC0125",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-40/daf52977-b6f8-458a-a6cb-a1558d4a8a1b"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-40/daf52977-b6f8-458a-a6cb-a1558d4a8a1b",
+    "event": "Reign of the Superboys",
+    "order": 19,
+    "optional": false,
+    "role": "core",
+    "alsoIn": [
+      {
+        "event": "Kingdom of Zod",
+        "order": 1,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0526dc0181",
@@ -9806,7 +10386,19 @@
     "line": "DC",
     "print": "2026-07-29",
     "lunar": "0526DC0007",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-annual-year-one-thousand-2026-1/e640fd0d-7940-43bf-aa20-aba1319d071f"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-annual-year-one-thousand-2026-1/e640fd0d-7940-43bf-aa20-aba1319d071f",
+    "event": "DC K.O.",
+    "order": 54,
+    "optional": true,
+    "role": "epilogue",
+    "alsoIn": [
+      {
+        "event": "Kingdom of Zod",
+        "order": 3,
+        "optional": true,
+        "role": "lead-in"
+      }
+    ]
   },
   {
     "id": "lunar-0626dc0174",
@@ -9922,7 +10514,11 @@
     "line": "DC",
     "print": "2026-08-12",
     "lunar": "0626DC0116",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1101/5dc4e246-a63a-4741-8498-cd1d3cac9b56"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1101/5dc4e246-a63a-4741-8498-cd1d3cac9b56",
+    "event": "Kingdom of Zod",
+    "order": 5,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0626dc0054",
@@ -9985,7 +10581,11 @@
     "line": "DC",
     "print": "2026-08-12",
     "lunar": "0626DC0111",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-16/96a75ae8-8f01-4af6-b9ac-a379197e65b9"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-16/96a75ae8-8f01-4af6-b9ac-a379197e65b9",
+    "event": "Kingdom of Zod",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0626dc0069",
@@ -10120,7 +10720,11 @@
     "line": "DC",
     "print": "2026-08-19",
     "lunar": "0626DC0120",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-16/24cc8bf9-ebad-4f05-9bbc-4c898c8390fd"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-16/24cc8bf9-ebad-4f05-9bbc-4c898c8390fd",
+    "event": "Kingdom of Zod",
+    "order": 6,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0626dc0107",
@@ -10156,7 +10760,11 @@
     "line": "DC",
     "print": "2026-08-26",
     "lunar": "0626DC0005",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-sunset-2026-1/0e457383-68d6-443a-a5f9-101f87be4089"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-sunset-2026-1/0e457383-68d6-443a-a5f9-101f87be4089",
+    "event": "Batman: Bad Seeds",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0626dc0170",
@@ -10201,7 +10809,11 @@
     "line": "DC",
     "print": "2026-08-26",
     "lunar": "0626DC0129",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-22/2dff1acd-5ea0-4a82-9538-1c5e153c6fa9"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-22/2dff1acd-5ea0-4a82-9538-1c5e153c6fa9",
+    "event": "Villain Amnesty",
+    "order": 6,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0626dc0044",
@@ -10219,7 +10831,11 @@
     "line": "DC",
     "print": "2026-08-26",
     "lunar": "0626DC0001",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-47/4566f632-f4c8-45fd-9362-f0a8a840629d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-47/4566f632-f4c8-45fd-9362-f0a8a840629d",
+    "event": "Batman: Bad Seeds",
+    "order": 3,
+    "optional": true,
+    "role": "prologue"
   },
   {
     "id": "lunar-0626dc0124",
@@ -10228,7 +10844,11 @@
     "line": "DC",
     "print": "2026-08-26",
     "lunar": "0626DC0124",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-41/0dfe8812-2e6d-4524-96ae-5a9998eef0f5"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-41/0dfe8812-2e6d-4524-96ae-5a9998eef0f5",
+    "event": "Kingdom of Zod",
+    "order": 7,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0626dc0187",
@@ -10291,7 +10911,11 @@
     "line": "DC",
     "print": "2026-09-02",
     "lunar": "0726DC0102",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batgirl-2024-23/c30ce4df-c426-466a-bb5d-da02d63a1a8b"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batgirl-2024-23/c30ce4df-c426-466a-bb5d-da02d63a1a8b",
+    "event": "Batman: Bad Seeds",
+    "order": 6,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0726dc0085",
@@ -10300,7 +10924,11 @@
     "line": "DC",
     "print": "2026-09-02",
     "lunar": "0726DC0085",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-2025-13/20fcf4eb-bce9-409b-bee5-7d461a40f95e"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-2025-13/20fcf4eb-bce9-409b-bee5-7d461a40f95e",
+    "event": "Batman: Bad Seeds",
+    "order": 5,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0198",
@@ -10381,7 +11009,11 @@
     "line": "DC",
     "print": "2026-09-09",
     "lunar": "0726DC0145",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1102/a8112d1d-d7a8-4739-a5a3-620526f507b3"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/action-comics-2016-1102/a8112d1d-d7a8-4739-a5a3-620526f507b3",
+    "event": "Kingdom of Zod",
+    "order": 9,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0028",
@@ -10408,7 +11040,11 @@
     "line": "DC",
     "print": "2026-09-09",
     "lunar": "0726DC0081",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-gotham-central-2026-1/8d6407d5-845f-4910-b188-072027199aa4"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-gotham-central-2026-1/8d6407d5-845f-4910-b188-072027199aa4",
+    "event": "Batman: Bad Seeds",
+    "order": 7,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0726dc0188",
@@ -10444,7 +11080,11 @@
     "line": "DC",
     "print": "2026-09-09",
     "lunar": "0726DC0140",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-17/029c6ab2-ffbe-428d-9f28-766a995f6da7"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/supergirl-2025-17/029c6ab2-ffbe-428d-9f28-766a995f6da7",
+    "event": "Kingdom of Zod",
+    "order": 8,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0032",
@@ -10489,7 +11129,11 @@
     "line": "DC",
     "print": "2026-09-16",
     "lunar": "0726DC0098",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batwoman-2026-7/381c4a68-130f-4128-97a4-e05b2cf8a958"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batwoman-2026-7/381c4a68-130f-4128-97a4-e05b2cf8a958",
+    "event": "Batman: Bad Seeds",
+    "order": 8,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0726dc0106",
@@ -10498,7 +11142,11 @@
     "line": "DC",
     "print": "2026-09-16",
     "lunar": "0726DC0106",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/catwoman-2018-91/c3a7c127-e595-44d7-80cf-64db63bfc639"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/catwoman-2018-91/c3a7c127-e595-44d7-80cf-64db63bfc639",
+    "event": "Batman: Bad Seeds",
+    "order": 10,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0726dc0206",
@@ -10533,7 +11181,11 @@
     "line": "DC",
     "print": "2026-09-16",
     "lunar": "0726DC0094",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/detective-comics-2016-1113/4216c022-d343-4d05-bd00-a9c3d915a948"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/detective-comics-2016-1113/4216c022-d343-4d05-bd00-a9c3d915a948",
+    "event": "Batman: Bad Seeds",
+    "order": 9,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0219",
@@ -10578,7 +11230,11 @@
     "line": "DC",
     "print": "2026-09-16",
     "lunar": "0726DC0111",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/nightwing-2016-142/b26ce9bd-f526-466a-bac8-ddf7e4705203"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/nightwing-2016-142/b26ce9bd-f526-466a-bac8-ddf7e4705203",
+    "event": "Batman: Bad Seeds",
+    "order": 11,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0726dc0130",
@@ -10587,7 +11243,11 @@
     "line": "DC",
     "print": "2026-09-16",
     "lunar": "0726DC0130",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-17/d173903f-4550-4842-95be-c02b8a60bcf2"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-unlimited-2025-17/d173903f-4550-4842-95be-c02b8a60bcf2",
+    "event": "Kingdom of Zod",
+    "order": 10,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0149",
@@ -10658,7 +11318,11 @@
     "line": "DC",
     "print": "2026-09-23",
     "lunar": "0726DC0115",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/harley-quinn-2021-66/b8e9e6e1-bded-4c33-b3b8-dce373f3c2f2"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/harley-quinn-2021-66/b8e9e6e1-bded-4c33-b3b8-dce373f3c2f2",
+    "event": "Batman: Bad Seeds",
+    "order": 12,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0726dc0157",
@@ -10667,7 +11331,11 @@
     "line": "DC",
     "print": "2026-09-23",
     "lunar": "0726DC0157",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-23/4aafa28f-5a2c-47ee-8bd5-7df76853171c"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-23/4aafa28f-5a2c-47ee-8bd5-7df76853171c",
+    "event": "Villain Amnesty",
+    "order": 7,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0134",
@@ -10676,7 +11344,11 @@
     "line": "DC",
     "print": "2026-09-23",
     "lunar": "0726DC0134",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-42/aeec7bc3-a1c3-45ff-a7ad-9c398f11c86d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-42/aeec7bc3-a1c3-45ff-a7ad-9c398f11c86d",
+    "event": "Kingdom of Zod",
+    "order": 11,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0232",
@@ -10738,7 +11410,11 @@
     "line": "DC",
     "print": "2026-09-30",
     "lunar": "0726DC0120",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-48/2f87c17c-a81c-4633-a0ea-6e1677a4169b"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-48/2f87c17c-a81c-4633-a0ea-6e1677a4169b",
+    "event": "Batman: Bad Seeds",
+    "order": 13,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0126",
@@ -10747,7 +11423,11 @@
     "line": "DC",
     "print": "2026-09-30",
     "lunar": "0726DC0126",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-kingdom-of-zod-special-2026-1/2dcbf32e-b77e-447a-a7c0-6737b5bfa321"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-kingdom-of-zod-special-2026-1/2dcbf32e-b77e-447a-a7c0-6737b5bfa321",
+    "event": "Kingdom of Zod",
+    "order": 12,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0153",
@@ -10791,7 +11471,11 @@
     "line": "DC",
     "print": "2026-10-07",
     "lunar": "0826DC0148",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batgirl-2024-24/2e77d390-e818-47d5-8dfe-aa3fd535fbbd"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batgirl-2024-24/2e77d390-e818-47d5-8dfe-aa3fd535fbbd",
+    "event": "Batman: Bad Seeds",
+    "order": 15,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0111",
@@ -10800,7 +11484,11 @@
     "line": "DC",
     "print": "2026-10-07",
     "lunar": "0826DC0111",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-2025-14/741f3a9e-2de7-4f26-b870-cfe3235c7fde"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-2025-14/741f3a9e-2de7-4f26-b870-cfe3235c7fde",
+    "event": "Batman: Bad Seeds",
+    "order": 14,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0726dc0180",
@@ -10890,7 +11578,11 @@
     "line": "DC",
     "print": "2026-10-14",
     "lunar": "0826DC0103",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-gotham-central-2026-2/37d4779c-c8d2-469f-ba2b-d38b05163e0a"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-gotham-central-2026-2/37d4779c-c8d2-469f-ba2b-d38b05163e0a",
+    "event": "Batman: Bad Seeds",
+    "order": 16,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0099",
@@ -10899,7 +11591,11 @@
     "line": "DC",
     "print": "2026-10-14",
     "lunar": "0826DC0099",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-streets-of-gotham-2026-1/4ff27e4a-a068-445d-a815-481cc7b560e8"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-streets-of-gotham-2026-1/4ff27e4a-a068-445d-a815-481cc7b560e8",
+    "event": "Batman: Bad Seeds",
+    "order": 17,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0233",
@@ -11016,7 +11712,11 @@
     "line": "DC",
     "print": "2026-10-21",
     "lunar": "0826DC0138",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batwoman-2026-8/528f3f1b-560f-4e69-8421-f2cc8ec65058"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batwoman-2026-8/528f3f1b-560f-4e69-8421-f2cc8ec65058",
+    "event": "Batman: Bad Seeds",
+    "order": 18,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0142",
@@ -11025,7 +11725,11 @@
     "line": "DC",
     "print": "2026-10-21",
     "lunar": "0826DC0142",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/catwoman-2018-92/47876ae2-eb9d-4736-8037-9e983acb622c"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/catwoman-2018-92/47876ae2-eb9d-4736-8037-9e983acb622c",
+    "event": "Batman: Bad Seeds",
+    "order": 19,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0237",
@@ -11052,7 +11756,11 @@
     "line": "DC",
     "print": "2026-10-21",
     "lunar": "0826DC0133",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/detective-comics-2016-1114/7dbfa033-2dd4-4848-85da-24432137d880"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/detective-comics-2016-1114/7dbfa033-2dd4-4848-85da-24432137d880",
+    "event": "Batman: Bad Seeds",
+    "order": 21,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0826dc0218",
@@ -11097,7 +11805,11 @@
     "line": "DC",
     "print": "2026-10-21",
     "lunar": "0826DC0151",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/nightwing-2016-143/9dab1c59-d936-4abb-9e0d-88d51f810e59"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/nightwing-2016-143/9dab1c59-d936-4abb-9e0d-88d51f810e59",
+    "event": "Batman: Bad Seeds",
+    "order": 20,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0179",
@@ -11151,7 +11863,11 @@
     "line": "DC",
     "print": "2026-10-28",
     "lunar": "0726DC0077",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-gotham-general-2026-1/48d3fb33-6c90-43f5-a42a-cfd0e42f9c6d"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-gotham-general-2026-1/48d3fb33-6c90-43f5-a42a-cfd0e42f9c6d",
+    "event": "Batman: Bad Seeds",
+    "order": 23,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0156",
@@ -11160,7 +11876,11 @@
     "line": "DC",
     "print": "2026-10-28",
     "lunar": "0826DC0156",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-sunrise-2026-1/0bcf7b40-359b-4745-846c-10ca24c7d310"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-sunrise-2026-1/0bcf7b40-359b-4745-846c-10ca24c7d310",
+    "event": "Batman: Bad Seeds",
+    "order": 25,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0826dc0253",
@@ -11187,7 +11907,11 @@
     "line": "DC",
     "print": "2026-10-28",
     "lunar": "0826DC0209",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-40/7ce3e674-2493-47c9-a08b-3b7b6dd5b8e2"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-40/7ce3e674-2493-47c9-a08b-3b7b6dd5b8e2",
+    "event": "Green Lantern: First Light",
+    "order": 1,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0826dc0127",
@@ -11196,7 +11920,11 @@
     "line": "DC",
     "print": "2026-10-28",
     "lunar": "0826DC0127",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/harley-quinn-2021-67/06e3dd38-fef6-4e81-9b02-43d86dd4b801"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/harley-quinn-2021-67/06e3dd38-fef6-4e81-9b02-43d86dd4b801",
+    "event": "Batman: Bad Seeds",
+    "order": 22,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0194",
@@ -11205,7 +11933,11 @@
     "line": "DC",
     "print": "2026-10-28",
     "lunar": "0826DC0194",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-24/4503f18f-7900-4649-a2d9-b49317689e16"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-24/4503f18f-7900-4649-a2d9-b49317689e16",
+    "event": "Villain Amnesty",
+    "order": 8,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0826dc0204",
@@ -11223,7 +11955,11 @@
     "line": "DC",
     "print": "2026-10-28",
     "lunar": "0826DC0121",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-49/0f115ec4-296d-4426-b2e3-0e8ee863ae5b"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/poison-ivy-2022-49/0f115ec4-296d-4426-b2e3-0e8ee863ae5b",
+    "event": "Batman: Bad Seeds",
+    "order": 24,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0826dc0173",
@@ -11449,7 +12185,11 @@
     "print": "2026-11-11",
     "lunar": "0926DC0153",
     "confirmed": "2026-12-16",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-22/28a89e0b-26d6-4f5d-8829-64c941692a6c"
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-corps-2025-22/28a89e0b-26d6-4f5d-8829-64c941692a6c",
+    "event": "Green Lantern: First Light",
+    "order": 2,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "legion-of-super-heroes-2026-3",
@@ -11604,7 +12344,11 @@
     "number": "2",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0826DC0107"
+    "lunar": "0826DC0107",
+    "event": "Batman: Bad Seeds",
+    "order": 26,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0926dc0195",
@@ -11645,7 +12389,11 @@
     "number": "41",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0156"
+    "lunar": "0926DC0156",
+    "event": "Green Lantern: First Light",
+    "order": 3,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-0926dc0099",
@@ -11662,7 +12410,11 @@
     "number": "25",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0143"
+    "lunar": "0926DC0143",
+    "event": "Villain Amnesty",
+    "order": 9,
+    "optional": true,
+    "role": "tie-in"
   },
   {
     "id": "lunar-0926dc0222",
@@ -11816,7 +12568,11 @@
     "number": "23",
     "line": "DC",
     "print": "2026-12-09",
-    "lunar": "1026DC0142"
+    "lunar": "1026DC0142",
+    "event": "Green Lantern: First Light",
+    "order": 4,
+    "optional": false,
+    "role": "core"
   },
   {
     "id": "lunar-1026dc0154",

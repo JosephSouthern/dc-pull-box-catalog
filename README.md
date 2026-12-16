@@ -28,3 +28,11 @@ The importer skips collected editions, cover variants, retailer bundles, facsimi
 
 Before publishing, review unexpected count changes, missing matches and new series. The builder refuses missing previous IDs, duplicate records, malformed URLs, absent Wednesday files, unexpected empty weeks and an entirely unmatched Ultra snapshot. It replaces catalog.json atomically. A changed product code needs explicit ID reconciliation. Keep the old ID in seed.json when correcting a record.
 
+
+## Crossover checklists
+
+On Wednesdays the workflow runs `python3 builder.py --incremental` then `python3 crossovers.py`. The latter can run alone against an existing catalog. It scans Comics in Order's DC All In event index, tracked guides, DCUI collections and the available Lunar weekly files. Incremental runners only have recent Lunar files. A missing guide produces a warning and leaves reviewed data intact. No login or AI key is used.
+
+Inspect crossover-review.json for proposed new lists, unmatched titles, and extra issues. DCUI collections may be grouped by series. Verify the sequence against published chapter numbering before copying proposals into reading-orders.json. Each event has a stable name used for follows, sources, and ordered [catalog ID, role] pairs. Only core is required. Other roles are prologue, lead-in, tie-in and epilogue. Include guide and collection slugs to watch those sources. A label and ordered upcoming titles allow automatic continuation after each title ships with the matching Lunar label. New events and changes to reviewed order or roles require editorial review. The scan cannot detect all untagged events or revisions to already matched chapters.
+
+After editing run `python3 crossovers.py` and `python3 -m unittest`. Commit both reports, reading-orders.json and catalog.json. Multiple memberships use alsoIn alongside the primary event, keeping a single issue ID. The reports count distinct issues separately from chapter appearances.

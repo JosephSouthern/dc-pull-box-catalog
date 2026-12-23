@@ -7761,11 +7761,11 @@
     "line": "Absolute Universe",
     "print": "2026-02-11",
     "lunar": "1225DC0082",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-wonder-woman-2026-annual-2026-1/5f161846-110b-4505-ac0b-42a3e64578d1",
     "event": "The Mark of Hecate",
     "order": 4,
     "optional": true,
-    "role": "epilogue",
-    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-wonder-woman-2026-annual-2026-1/5f161846-110b-4505-ac0b-42a3e64578d1"
+    "role": "epilogue"
   },
   {
     "id": "lunar-1225dc0138",
@@ -12348,7 +12348,9 @@
     "number": "1",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0091"
+    "lunar": "0926DC0091",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-2026-annual-2026-1/338eb631-8923-4e75-8d64-87d26eec0303",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0826dc0107",
@@ -12357,6 +12359,8 @@
     "line": "DC",
     "print": "2026-11-25",
     "lunar": "0826DC0107",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-bad-seeds-gotham-general-2026-2/8e93d662-e3a7-4c24-8e96-5db3ebd4f98e",
+    "confirmed": "2026-12-23",
     "event": "Batman: Bad Seeds",
     "order": 26,
     "optional": true,
@@ -12368,7 +12372,9 @@
     "number": "4",
     "line": "Vertigo",
     "print": "2026-11-25",
-    "lunar": "0926DC0195"
+    "lunar": "0926DC0195",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/black-tower-the-raven-conspiracy-2026-4/f599c041-1ba1-4bf4-9162-693aff69f7fe",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0177",
@@ -12385,7 +12391,9 @@
     "number": "5",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0186"
+    "lunar": "0926DC0186",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dark-knights-of-steel-ii-2026-5/35f33cc6-1e3f-4e19-943e-f62aa2e78c91",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0023",
@@ -12393,7 +12401,9 @@
     "number": "6",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0023"
+    "lunar": "0926DC0023",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-deadman-2026-6/db971ecf-1c64-49b9-b1f6-8edf12b8ab66",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0156",
@@ -12458,7 +12468,9 @@
     "number": "8",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0030"
+    "lunar": "0926DC0030",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/zatanna-2026-8/3f24cf62-abe4-4ddf-bede-90d0372b917a",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-1026dc0046",
@@ -12753,5 +12765,90 @@
     "line": "DC",
     "print": "2026-12-16",
     "lunar": "1026DC0128"
+  },
+  {
+    "id": "lunar-1026dc0169",
+    "series": "100 Bullets: The US of Anger",
+    "number": "6",
+    "line": "Vertigo",
+    "print": "2026-12-23",
+    "lunar": "1026DC0169"
+  },
+  {
+    "id": "lunar-1026dc0042",
+    "series": "Absolute Wonder Woman",
+    "number": "27",
+    "line": "Absolute Universe",
+    "print": "2026-12-23",
+    "lunar": "1026DC0042"
+  },
+  {
+    "id": "lunar-0926dc0180",
+    "series": "Bizarro Year None",
+    "number": "4",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "0926DC0180"
+  },
+  {
+    "id": "lunar-1026dc0138",
+    "series": "Green Lantern",
+    "number": "42",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "1026DC0138",
+    "event": "Green Lantern: First Light",
+    "order": 5,
+    "optional": false,
+    "role": "core"
+  },
+  {
+    "id": "lunar-1026dc0083",
+    "series": "Harley Quinn",
+    "number": "69",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "1026DC0083",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/harley-quinn-2016-69/d07966f2-cfbb-463a-aabe-360ac4d09e54"
+  },
+  {
+    "id": "lunar-1026dc0119",
+    "series": "Justice League Unlimited",
+    "number": "26",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "1026DC0119"
+  },
+  {
+    "id": "lunar-1026dc0101",
+    "series": "Superman",
+    "number": "45",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "1026DC0101"
+  },
+  {
+    "id": "lunar-1026dc0125",
+    "series": "The Flash",
+    "number": "40",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "1026DC0125"
+  },
+  {
+    "id": "lunar-1026dc0114",
+    "series": "Wonder Woman",
+    "number": "40",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "1026DC0114"
+  },
+  {
+    "id": "lunar-1026dc0021",
+    "series": "Zatanna",
+    "number": "9",
+    "line": "DC",
+    "print": "2026-12-23",
+    "lunar": "1026DC0021"
   }
 ]

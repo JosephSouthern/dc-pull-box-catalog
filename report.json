@@ -1,7 +1,7 @@
 {
-  "through": "2026-12-16",
-  "issues": 1340,
-  "linked": 1255,
+  "through": "2026-12-23",
+  "issues": 1350,
+  "linked": 1262,
   "weeks": {
     "2024-10-02": 15,
     "2024-10-09": 7,
@@ -118,12 +118,13 @@
     "2026-11-25": 14,
     "2026-12-02": 7,
     "2026-12-09": 15,
-    "2026-12-16": 14
+    "2026-12-16": 14,
+    "2026-12-23": 10
   },
   "knownEmpty": {
     "2025-12-31": "https://comicbookclublive.com/2025/12/01/top-11-dc-comics-for-december-2025/"
   },
-  "ultraChecked": "2026-12-16",
+  "ultraChecked": "2026-12-23",
   "missingPrevious": [],
   "unlinked": [
     [
@@ -362,36 +363,6 @@
     ],
     [
       "2026-11-25",
-      "Batman 2026 Annual",
-      "1",
-      "0926DC0091"
-    ],
-    [
-      "2026-11-25",
-      "Batman: Bad Seeds – Gotham General",
-      "2",
-      "0826DC0107"
-    ],
-    [
-      "2026-11-25",
-      "Black Tower: The Raven Conspiracy",
-      "4",
-      "0926DC0195"
-    ],
-    [
-      "2026-11-25",
-      "Dark Knights of Steel II",
-      "5",
-      "0926DC0186"
-    ],
-    [
-      "2026-11-25",
-      "Deadman",
-      "6",
-      "0926DC0023"
-    ],
-    [
-      "2026-11-25",
       "Green Lantern",
       "41",
       "0926DC0156"
@@ -421,251 +392,288 @@
       "0926DC0160"
     ],
     [
-      "2026-11-25",
-      "Zatanna (2026)",
-      "8",
-      "0926DC0030"
-    ],
-    [
       "2026-12-02",
-      "SUPERGIRL SURVIVE",
+      "Supergirl: Survive",
       "5",
       "0926DC0190"
     ],
     [
       "2026-12-02",
-      "DEMON",
+      "The Demon",
       "3",
       "1026DC0013"
     ],
     [
       "2026-12-02",
-      "JONAH HEX AND THE SHADOW OF DEATH",
+      "Jonah Hex and the Shadow of Death",
       "3",
       "1026DC0017"
     ],
     [
       "2026-12-02",
-      "ABSOLUTE SUPERMAN",
+      "Absolute Superman",
       "26",
       "1026DC0046"
     ],
     [
       "2026-12-02",
-      "BATMAN",
+      "Batman (2025)",
       "16",
       "1026DC0063"
     ],
     [
       "2026-12-02",
-      "GANGS OF GOTHAM",
+      "Gangs of Gotham",
       "2",
       "1026DC0070"
     ],
     [
       "2026-12-02",
-      "SUPERMAN THE STRANGER",
+      "Superman: The Stranger",
       "4",
       "1026DC0162"
     ],
     [
       "2026-12-09",
-      "LEGION OF SUPER-HEROES",
+      "Legion of Super-Heroes",
       "4",
       "1026DC0001"
     ],
     [
       "2026-12-09",
-      "DOOM PATROL",
+      "The Doom Patrol",
       "4",
       "1026DC0005"
     ],
     [
       "2026-12-09",
-      "TEEN TITANS",
+      "Teen Titans",
       "4",
       "1026DC0009"
     ],
     [
       "2026-12-09",
-      "FURY OF FIRESTORM",
+      "The Fury of Firestorm",
       "9",
       "1026DC0026"
     ],
     [
       "2026-12-09",
-      "BARBARA GORDON BREAKOUT",
+      "Barbara Gordon: Breakout",
       "8",
       "1026DC0029"
     ],
     [
       "2026-12-09",
-      "BATGIRL",
+      "Batgirl",
       "26",
       "1026DC0077"
     ],
     [
       "2026-12-09",
-      "POISON IVY",
+      "Poison Ivy",
       "50",
       "1026DC0087"
     ],
     [
       "2026-12-09",
-      "ACTION COMICS",
+      "Action Comics",
       "1105",
       "1026DC0097"
     ],
     [
       "2026-12-09",
-      "SUPERGIRL",
+      "Supergirl",
       "20",
       "1026DC0110"
     ],
     [
       "2026-12-09",
-      "EMPEROR AQUAMAN",
+      "Emperor Aquaman",
       "24",
       "1026DC0135"
     ],
     [
       "2026-12-09",
-      "GREEN LANTERN CORPS",
+      "Green Lantern Corps",
       "23",
       "1026DC0142"
     ],
     [
       "2026-12-09",
-      "CLAYFACE CELEBRITY DIRT",
+      "Clayface: Celebrity Dirt",
       "6",
       "1026DC0148"
     ],
     [
       "2026-12-09",
-      "HITMAN IT WAS THE NINETIES SPECIAL",
+      "Hitman: It Was the Nineties Special",
       "1",
       "1026DC0154"
     ],
     [
       "2026-12-09",
-      "BATMAN & ROBIN YEAR ONE DYNAMIC DUOS",
+      "Batman & Robin: Year One – Dynamic Duos",
       "5",
       "1026DC0158"
     ],
     [
       "2026-12-16",
-      "ABSOLUTE BATMAN BEYOND ARK-M",
+      "Absolute Batman Beyond Ark-M",
       "1",
       "0926DC0047"
     ],
     [
       "2026-12-16",
-      "MAD MAGAZINE",
+      "MAD Magazine",
       "603",
       "0926DC0208"
     ],
     [
       "2026-12-16",
-      "BATWOMAN",
+      "Batwoman",
       "10",
       "1026DC0032"
     ],
     [
       "2026-12-16",
-      "LOBO",
+      "Lobo",
       "10",
       "1026DC0035"
     ],
     [
       "2026-12-16",
-      "DEATHSTROKE THE TERMINATOR",
+      "Deathstroke the Terminator",
       "10",
       "1026DC0039"
     ],
     [
       "2026-12-16",
-      "ABSOLUTE FLASH",
+      "Absolute Flash",
       "22",
       "1026DC0055"
     ],
     [
       "2026-12-16",
-      "NIGHTWING",
+      "Nightwing",
       "145",
       "1026DC0073"
     ],
     [
       "2026-12-16",
-      "CATWOMAN",
+      "Catwoman",
       "94",
       "1026DC0079"
     ],
     [
       "2026-12-16",
-      "DETECTIVE COMICS",
+      "Detective Comics",
       "1116",
       "1026DC0094"
     ],
     [
       "2026-12-16",
-      "SUPERMAN UNLIMITED",
+      "Superman Unlimited",
       "20",
       "1026DC0107"
     ],
     [
       "2026-12-16",
-      "TALES OF THE GREEN LANTERN CORPS TRAINING DAY",
+      "Tales of the Green Lantern Corps Training Day",
       "1",
       "1026DC0128"
     ],
     [
       "2026-12-16",
-      "NEW TITANS",
+      "New Titans",
       "42",
       "1026DC0132"
     ],
     [
       "2026-12-16",
-      "BATMAN SUPERMAN WORLDS FINEST",
+      "Batman/Superman: World’s Finest",
       "58",
       "1026DC0145"
     ],
     [
       "2026-12-16",
-      "END OF LIFE",
+      "End of Life",
       "11",
       "1026DC0173"
+    ],
+    [
+      "2026-12-23",
+      "Bizarro Year None",
+      "4",
+      "0926DC0180"
+    ],
+    [
+      "2026-12-23",
+      "Zatanna",
+      "9",
+      "1026DC0021"
+    ],
+    [
+      "2026-12-23",
+      "Absolute Wonder Woman",
+      "27",
+      "1026DC0042"
+    ],
+    [
+      "2026-12-23",
+      "Superman",
+      "45",
+      "1026DC0101"
+    ],
+    [
+      "2026-12-23",
+      "Wonder Woman",
+      "40",
+      "1026DC0114"
+    ],
+    [
+      "2026-12-23",
+      "Justice League Unlimited",
+      "26",
+      "1026DC0119"
+    ],
+    [
+      "2026-12-23",
+      "The Flash",
+      "40",
+      "1026DC0125"
+    ],
+    [
+      "2026-12-23",
+      "Green Lantern",
+      "42",
+      "1026DC0138"
+    ],
+    [
+      "2026-12-23",
+      "100 Bullets: The US of Anger",
+      "6",
+      "1026DC0169"
     ]
   ],
   "ultraUnmatched": [
-    "dc-finest-hawkman-wings-across-time"
+    "absolute-wonder-woman-2024-26",
+    "justice-league-unlimited-2024-25",
+    "superman-2023-44",
+    "green-lantern-2023-41",
+    "the-flash-2023-39",
+    "harley-quinn-2021-68",
+    "dc-finest-the-joker-the-last-ha-ha",
+    "kingdom-come-30th-anniversary-deluxe-edition"
   ],
-  "crossovers": {
-    "events": 13,
-    "issues": 163,
-    "required": 84,
-    "optional": 93
-  },
   "health": {
     "pending": [
-      "lunar-0926dc0174",
-      "lunar-0926dc0103",
-      "lunar-0926dc0111",
-      "lunar-0926dc0164",
-      "lunar-0926dc0107",
-      "lunar-0926dc0134",
       "lunar-0926dc0052",
-      "lunar-0926dc0091",
-      "lunar-0826dc0107",
-      "lunar-0926dc0195",
-      "lunar-0926dc0186",
-      "lunar-0926dc0023",
       "lunar-0926dc0156",
       "lunar-0926dc0143",
       "lunar-0926dc0222",
       "lunar-0926dc0115",
       "lunar-0926dc0160",
-      "lunar-0926dc0030",
       "lunar-1026dc0046",
       "lunar-1026dc0063",
       "lunar-1026dc0070",
@@ -700,7 +708,16 @@
       "lunar-1026dc0132",
       "lunar-1026dc0073",
       "lunar-1026dc0107",
-      "lunar-1026dc0128"
+      "lunar-1026dc0128",
+      "lunar-1026dc0169",
+      "lunar-1026dc0042",
+      "lunar-0926dc0180",
+      "lunar-1026dc0138",
+      "lunar-1026dc0119",
+      "lunar-1026dc0101",
+      "lunar-1026dc0125",
+      "lunar-1026dc0114",
+      "lunar-1026dc0021"
     ],
     "watching": [
       "lunar-0924dc220",
@@ -736,22 +753,49 @@
       "lunar-0626dc0166",
       "lunar-0726dc0206"
     ],
-    "review": [],
-    "warnings": [],
+    "review": [
+      {
+        "id": "lunar-0926dc0174",
+        "title": "Batman/Superman: World’s Finest #57",
+        "candidates": []
+      },
+      {
+        "id": "lunar-0926dc0103",
+        "title": "Catwoman #93",
+        "candidates": []
+      },
+      {
+        "id": "lunar-0926dc0111",
+        "title": "Detective Comics #1115",
+        "candidates": []
+      },
+      {
+        "id": "lunar-0926dc0164",
+        "title": "New Titans #41",
+        "candidates": []
+      },
+      {
+        "id": "lunar-0926dc0107",
+        "title": "Nightwing #144",
+        "candidates": []
+      },
+      {
+        "id": "lunar-0926dc0134",
+        "title": "Wonder Woman #39",
+        "candidates": []
+      }
+    ],
+    "warnings": [
+      "Ultra matches fell by more than half",
+      "More unmatched Ultra entries than matches"
+    ],
     "ultraCurrent": [
-      "action-comics-2016-1104",
-      "barbara-gordon-breakout-2026-7",
-      "batman-robin-year-one-dynamic-duos-2026-4",
-      "bleeding-hearts-2026-9",
-      "clayface-celebrity-dirt-2026-5",
-      "emperor-aquaman-2025-23",
-      "green-lantern-corps-2025-22",
-      "legion-of-super-heroes-2026-3",
-      "supergirl-2025-19",
-      "teen-titans-2026-3",
-      "the-doom-patrol-2026-3",
-      "the-fury-of-firestorm-2026-8",
-      "the-jokers-christmas-carol-2026-1"
+      "lunar-0826dc0107",
+      "lunar-0926dc0023",
+      "lunar-0926dc0030",
+      "lunar-0926dc0091",
+      "lunar-0926dc0186",
+      "lunar-0926dc0195"
     ],
     "ultraHistory": {
       "barbara-gordon-breakout-2026-7": {
@@ -802,11 +846,41 @@
         "firstSeen": "2026-12-15",
         "lastSeen": "2026-12-16"
       },
+      "lunar-0926dc0091": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0826dc0107": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0926dc0195": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0926dc0186": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0926dc0023": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0926dc0030": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
       "the-jokers-christmas-carol-2026-1": {
         "firstSeen": "2026-12-15",
         "lastSeen": "2026-12-16"
       }
     }
   },
-  "catalogSHA256": "046143f476edbec03fd226bbcf5d73539e5f948d9dd6b2df2f2e60119b589944"
+  "crossovers": {
+    "events": 13,
+    "issues": 164,
+    "required": 85,
+    "optional": 93
+  },
+  "catalogSHA256": "253b55b3af623a854c6e0d6a255a985d0e2e5da1f8f49099e16e17e24c573081"
 }

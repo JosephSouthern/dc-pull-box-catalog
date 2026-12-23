@@ -788,7 +788,6 @@
       "https://comiclegion.com/blogs/news/new-black-hand-alexandra-dewitt-green-lantern-first-light"
     ],
     "upcoming": [
-      "Green Lantern #42",
       "Green Lantern Corps #24"
     ],
     "label": "GREEN LANTERN FIRST LIGHT",
@@ -807,6 +806,10 @@
       ],
       [
         "lunar-1026dc0142",
+        "core"
+      ],
+      [
+        "lunar-1026dc0138",
         "core"
       ]
     ]

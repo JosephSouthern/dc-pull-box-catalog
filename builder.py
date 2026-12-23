@@ -4,6 +4,7 @@ import collections
 import json
 import re
 import uuid
+import reliability as quality
 from sources import CACHE, ROOT, START, DAY, collect, dates, dt, fetch, get, ET
 
 EMPTY_WEEKS = {'2025-12-31': 'https://comicbookclublive.com/2025/12/01/top-11-dc-comics-for-december-2025/'}
@@ -68,10 +69,13 @@ def refresh_links(today):
         raise ValueError('Incomplete DCUI index')
     write(CACHE/'links.json',books)
     html = get(ULTRA).decode()
-    slugs = list(dict.fromkeys(re.findall(r'/comics/book/([\w-]+)/[0-9a-f-]{36}/new-to-read-dcu-row-ultra',html)))
+    pairs = re.findall(r'/comics/book/([\w-]+)/([0-9a-f-]{36})/new-to-read-dcu-row-ultra',html)
+    ids = dict(pairs)
+    quality.require(len(set(pairs)) == len(ids), 'Ambiguous Ultra slug')
+    slugs = list(ids)
     if not slugs:
         raise ValueError('Ultra collection format changed')
-    write(CACHE/'ultra.json',dict(date=str(today),slugs=slugs))
+    write(CACHE/'ultra.json',dict(date=str(today),slugs=slugs,ids=ids))
 
 def index_links(books):
     links = collections.defaultdict(list)
@@ -121,6 +125,7 @@ def validate(result):
         if dup:
             raise ValueError(f'Duplicate {key}: {dup[:5]}')
     seen = set()
+    uuids = set()
     for i in result:
         k = i['series'].lower(), i['number'], i['print']
         if k in seen:
@@ -130,13 +135,30 @@ def validate(result):
             match = LINK.fullmatch(i['url'])
             if not match:
                 raise ValueError(i['url'])
-            uuid.UUID(match[2])
+            book = uuid.UUID(match[2])
+            quality.require(book not in uuids, 'Duplicate issue UUID '+str(book))
+            uuids.add(book)
 
 def build(today, partial=False, since=START):
     books = json.loads((CACHE/'links.json').read_text())
     ultra = json.loads((CACHE/'ultra.json').read_text())
     links = index_links(books)
     old = json.loads(APP.read_text())
+    if not partial:
+        quality.require(len(books) >= 10000, 'Incomplete book index')
+        historically_linked = {i['url'] for i in old if i.get('url')}
+        retained = historically_linked.intersection(books.values())
+        quality.require(len(retained)*100 >= 95*len(historically_linked), 'Book index lost over 5% of known links')
+    reviews = quality.decisions(json.loads((ROOT/'link-decisions.json').read_text()))
+    previous = json.loads((ROOT/'report.json').read_text())
+    held = {}
+    def resolve(item, options):
+        quality.resolve(item, reviews, options, used)
+        if 'url' not in item:
+            if options:
+                held[item['id']] = options
+            unresolved.append([item['print'],item['series'],item['number'],item['lunar']])
+        out.append(item)
     prior = {i['lunar']:i for i in old if i.get('lunar')}
     seed = {(norm(i['series']),i['number']):i for i in SEED}
     out, unresolved, used = [], [], set()
@@ -145,18 +167,9 @@ def build(today, partial=False, since=START):
         if since == START or record['print'] >= str(since):
             continue
         item = dict(record)
-        if 'url' not in item:
-            year = int(item['print'][:4])
-            options = [u for y,u in links[norm(item['series']),item['number']] if year-1 <= y <= year]
-            if len(options)==1 and options[0] not in used:
-                item['url'] = options[0]
-        if 'url' in item:
-            used.add(item['url'])
-            if item['url'].split('/')[-2] in ultra['slugs']:
-                item['confirmed'] = ultra['date']
-        else:
-            unresolved.append([item['print'],item['series'],item['number'],item['lunar']])
-        out.append(item)
+        year = int(item['print'][:4])
+        options = [u for y,u in links[norm(item['series']),item['number']] if year-1 <= y <= year]
+        resolve(item, options)
     for day,raw,num,upc,sku in candidates(today):
         if day < since:
             continue
@@ -180,21 +193,12 @@ def build(today, partial=False, since=START):
             item['series'] = 'Batman (2025)'
         link_key = (norm(raw),num) if raw.startswith('DC HORROR PRESENTS') else key
         choices = sorted((year,url) for year,url in links[link_key] if day.year-40<=year<=day.year)
-        if choices and 'url' not in item:
-            year,url = choices[-1]
-            # Avoid linking a new #1 to an older volume with the same name.
-            allowed_age = 1 if num == '1' else max(3, int(num)//6 + 1)
-            if day.year-year <= allowed_age and url not in used:
-                item['url'] = url
+        allowed_age = 1 if num == '1' else max(3, int(num)//6 + 1)
+        options = [url for year,url in choices if day.year-year <= allowed_age]
         if raw=='DC ALL IN 2025 FCBD SPECIAL EDITION':
             item['note'] = 'Optional prelude to Superman Unlimited.'
-        if 'url' in item:
-            used.add(item['url'])
-            if item['url'].split('/')[-2] in ultra['slugs']:
-                item['confirmed'] = ultra['date']
-        else:
-            unresolved.append([str(day),raw,num,sku])
-        out.append(item)
+        resolve(item, options)
+    observed = quality.observe(out, ultra)
     order = {i['id']:n for n,i in enumerate(SEED)}
     out.sort(key=lambda i:(i['print'],order.get(i['id'],999),i['series']))
     validate(out)
@@ -204,17 +208,22 @@ def build(today, partial=False, since=START):
     report = dict(through=str(today),issues=len(out),linked=len(out)-len(unresolved),weeks=weeks,
                   knownEmpty=EMPTY_WEEKS, ultraChecked=ultra['date'], missingPrevious=sorted(missing),unlinked=unresolved,
                   ultraUnmatched=[s for s in ultra['slugs'] if not any('/'+s+'/' in u for u in used)])
-    write(ROOT/'report.json',report)
     print(len(out),'issues;',len(unresolved),'unlinked;',len(missing),'missing previous;',sum(n==0 for n in weeks.values()),'empty weeks')
     if partial:
+        write(CACHE/'preview-report.json',report)
         write(CACHE/'preview.json',out)
         return
     if missing or any(not count and week not in EMPTY_WEEKS for week,count in weeks.items()) or any(not (CACHE/f'{d}.json').exists() for d in dates(today) if d>=since):
-        raise ValueError('Refusing incomplete update. Inspect report.json.')
-    if not any(i.get('confirmed')==ultra['date'] for i in out):
+        raise ValueError('Refusing incomplete update. Run a preview to diagnose.')
+    if not observed:
         raise ValueError('No Ultra matches')
+    quality.require(str(today) >= previous['through'], 'Snapshot date regression')
+    quality.compatible(old, out)
+    report['health'] = quality.health(out, report, reviews, previous, held)
     from crossovers import apply, ORDER_FILE
     report['crossovers'] = apply(out,json.loads(ORDER_FILE.read_text()))
+    report['catalogSHA256'] = quality.digest(out)
+    quality.require(sum(weeks.values()) == len(out), 'Incomplete week coverage')
     write(ROOT/'report.json',report)
     write(APP,out)
 

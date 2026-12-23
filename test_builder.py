@@ -21,7 +21,9 @@ class CatalogTests(unittest.TestCase):
     def test_refuse_incomplete(self):
         with tempfile.TemporaryDirectory() as d, patch.object(b,'ROOT',Path(d)), patch.object(b,'CACHE',Path(d)), patch.object(b,'APP',Path(d)/'app.json'):
             b.write(b.APP,[{'id':'saved'}])
-            b.write(b.CACHE/'links.json',{})
+            b.write(b.ROOT/'link-decisions.json',[])
+            b.write(b.ROOT/'report.json',{'through':str(b.START)})
+            b.write(b.CACHE/'links.json',{str(i):str(i) for i in range(10000)})
             b.write(b.CACHE/'ultra.json',{'date':str(b.START),'slugs':[]})
             with self.assertRaises(ValueError):
                 b.build(b.START)

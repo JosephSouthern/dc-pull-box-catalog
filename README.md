@@ -42,3 +42,27 @@ After editing run `python3 crossovers.py` and `python3 -m unittest`. Commit both
 Append one entry to `review-decisions.json` for each reviewed issue and event pair. Record the ISO date, exact event name, stable issue ID, title, decision (`approve` or `exclude`), reason and source URLs. Keep prior entries. The last entry for the pair wins. To reverse a decision append a new entry explaining the change.
 
 For approvals, place the chapter in `reading-orders.json` with its reviewed role and position. For exclusions, omit it from that event only. The builder checks consistency and filters excluded IDs from distributor matches, carried reviews, guide proposals, DCUI additions and automatic continuations. Guide signatures use the filtered sequence. Run `python3 crossovers.py` and `python3 -m unittest` before committing the log and updated data. The log is public and contains editorial decisions only.
+
+## 7.3 · Catalog reliability
+
+The December 16 snapshot includes 12 reviewed direct links. The review on December 22 used DC issue listings and the [DC W.I.P. series](https://www.dcuniverseinfinite.com/comics/series/dc-wip-2025/646bf378-712f-4c54-955e-3b341f9d445b). Where digital and print dates disagree, keep the Lunar release date. A listing is evidence of identity only. It does not establish subscription access, iOS routing, cover availability or reuse rights.
+
+### Link review
+
+Append decisions in link-decisions.json, distinct from the event decisions. Preserve id, lunar, series, number, ISO review date, reason and decision. The latest dated entry for the ID wins. Use link with a verified direct HTTPS url or watch to leave a missing issue unresolved until new evidence emerges. The builder checks all four identity fields. It refuses to change a previously published UUID or silently attach a guessed link to a watched record. A watch does not revoke an existing link.
+
+Inspect report.json under health after each refresh.
+
+- pending covers missing links under 30 days without conflicting evidence.
+- watching lists reviewed gaps without a new candidate. This does not imply unavailability.
+- review lists new older gaps and ambiguous or held candidates. Verify series, edition, issue number and destination, then add a decision. A watched item with a candidate stays visible for manual review. If the same false candidate persists, it will continue to alert.
+- ultraHistory preserves firstSeen and lastSeen by stable issue ID. The initial 13 first observations came from the December 15 baseline (0127ee0). These are observation dates only. The app continues using confirmed for the most recent observation. ultraCurrent lists records observed on the check date. Unknown older issues are not backdated.
+- warnings include a repeated Ultra set on a later date, fewer than half the prior matches, mostly unmatched Ultra entries or a Wednesday with just one or two singles. A quiet week may be legitimate.
+
+Invalid identity, stale inputs, losing more than 5% of known URLs in the sitemap, duplicate UUIDs, unsupported gaps in print weeks and empty Ultra matches fail before publication. Preview mode writes cache/preview-report.json and cache/preview.json only. Offline replay requires the matching date and complete caches. Do not manufacture an observation date to get past the checks.
+
+### Monitoring
+
+Run `python3 -m unittest` and `python3 monitor.py .` before packaging. The checksum is over catalog.json bytes. Rebuilding crossovers also updates it. The deploy workflow rejects a report that does not correspond to the catalog. The separate Wednesday catalog health workflow runs at 22:47 UTC after the scheduled retries. It downloads the actual Pages catalog, report and crossover review, checks freshness, and fails with a summary when attention is needed. Run it manually with workflow_dispatch to check Pages at any time after deployment.
+
+Alerts use GitHub Actions failure notifications. Enable Actions notifications for the account responsible for the schedule. No issue, email integration, paid service or additional secret is created. A warning does not retract an otherwise valid publication. A missed GitHub scheduler run cannot be detected if GitHub also skips the independent check. The local monitor with --live checks freshness against the most recent Wednesday and returns failure for open alerts. Use a separate directory containing all three public files to check a deployment manually.

@@ -2833,7 +2833,8 @@
     "number": "1",
     "line": "DC",
     "print": "2025-03-26",
-    "lunar": "0125DC069"
+    "lunar": "0125DC069",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/peacemaker-presents-the-vigilanteeagly-double-feature-1/8ce4d431-c574-457d-aa59-bf2273b13213"
   },
   {
     "id": "lunar-0125dc196",
@@ -5495,7 +5496,8 @@
     "number": "1",
     "line": "DC",
     "print": "2025-09-17",
-    "lunar": "0725DC031"
+    "lunar": "0725DC031",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-absolute-batman-1-2025-1/0e4f24a3-b009-4877-9926-2ec3996c4f4d"
   },
   {
     "id": "lunar-0725dc100",
@@ -5927,7 +5929,8 @@
     "number": "9",
     "line": "DC",
     "print": "2025-10-08",
-    "lunar": "0625DC197"
+    "lunar": "0625DC197",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-the-long-halloween-the-last-halloween-2024-9/d4776057-7526-423e-ab92-7ace0be83ebc"
   },
   {
     "id": "lunar-0825dc0214",
@@ -6014,7 +6017,8 @@
     "number": "1",
     "line": "DC",
     "print": "2025-10-15",
-    "lunar": "0825DC0225"
+    "lunar": "0825DC0225",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-american-vampire-1-2025-1/b5635e3d-5092-4dd9-9073-47973e7871d8"
   },
   {
     "id": "lunar-0825dc0170",
@@ -7225,7 +7229,8 @@
     "number": "1",
     "line": "Absolute Universe",
     "print": "2026-01-07",
-    "lunar": "1025DC0056"
+    "lunar": "1025DC0056",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-batman-ark-m-2026-1/0926eb68-38a6-4481-9ad6-604099307f4c"
   },
   {
     "id": "lunar-1125dc0063",
@@ -7759,7 +7764,8 @@
     "event": "The Mark of Hecate",
     "order": 4,
     "optional": true,
-    "role": "epilogue"
+    "role": "epilogue",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-wonder-woman-2026-annual-2026-1/5f161846-110b-4505-ac0b-42a3e64578d1"
   },
   {
     "id": "lunar-1225dc0138",
@@ -7904,7 +7910,8 @@
     "number": "1",
     "line": "DC",
     "print": "2026-02-18",
-    "lunar": "1225DC0218"
+    "lunar": "1225DC0218",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-dark-nights-metal-1-2026-1/e083baf6-b2e5-4290-bbf2-d7e5301582c2"
   },
   {
     "id": "lunar-1225dc0013",
@@ -9934,7 +9941,8 @@
     "number": "1",
     "line": "DC",
     "print": "2026-07-01",
-    "lunar": "0426DC0204"
+    "lunar": "0426DC0204",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-supergirl-woman-of-tomorrow-1-2026-1/2cc47296-475d-4576-99b9-ae0af266bd12"
   },
   {
     "id": "lunar-0526dc0166",
@@ -10235,7 +10243,8 @@
     "number": "1",
     "line": "DC",
     "print": "2026-07-22",
-    "lunar": "0526DC0177"
+    "lunar": "0526DC0177",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dark-knights-of-steel-ll-special-heir-to-the-sea-2026-1/118aecaa-763a-4cbc-95c7-27d325fbd8de"
   },
   {
     "id": "lunar-0526dc0104",
@@ -11300,7 +11309,8 @@
     "number": "1",
     "line": "DC",
     "print": "2026-09-23",
-    "lunar": "0726DC0238"
+    "lunar": "0726DC0238",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-batman-the-dark-knight-returns-1-2026-1/7865cdea-965c-4053-b9cd-8495b7156947"
   },
   {
     "id": "lunar-0726dc0165",
@@ -11401,7 +11411,8 @@
     "number": "1",
     "line": "DC",
     "print": "2026-09-30",
-    "lunar": "0726DC0239"
+    "lunar": "0726DC0239",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-watchmen-1-2026/d68c50c9-ac8c-4d62-b2fc-a2f916f46a25"
   },
   {
     "id": "lunar-0726dc0120",
@@ -11435,7 +11446,8 @@
     "number": "1",
     "line": "DC",
     "print": "2026-09-30",
-    "lunar": "0726DC0153"
+    "lunar": "0726DC0153",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/wonder-woman-annual-wonder-war-the-matriarch-2026-1/45a87020-88f9-46ee-b147-321601a1d547"
   },
   {
     "id": "lunar-0726dc0036",

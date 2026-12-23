@@ -1,0 +1,414 @@
+[
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0924dc220",
+    "lunar": "0924DC220",
+    "series": "Looney Tunes",
+    "number": "281",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1124dc180",
+    "lunar": "1124DC180",
+    "series": "Limited Edition the Untold Legend of the Batman",
+    "number": "1",
+    "decision": "watch",
+    "reason": "Limited edition. Do not substitute the 1980 original"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0125dc236",
+    "lunar": "0125DC236",
+    "series": "Teen Titans Go!",
+    "number": "1",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0125dc204",
+    "lunar": "0125DC204",
+    "series": "DC x Sonic the Hedgehog",
+    "number": "1",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0125dc069",
+    "lunar": "0125DC069",
+    "series": "Peacemaker Presents the Vigilante Eagly Double Feature",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/peacemaker-presents-the-vigilanteeagly-double-feature-1/8ce4d431-c574-457d-aa59-bf2273b13213"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0225dc224",
+    "lunar": "0225DC224",
+    "series": "Teen Titans Go!",
+    "number": "2",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0225dc212",
+    "lunar": "0225DC212",
+    "series": "DC x Sonic the Hedgehog",
+    "number": "2",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0325dc193",
+    "lunar": "0325DC193",
+    "series": "Teen Titans Go!",
+    "number": "3",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0325dc191",
+    "lunar": "0325DC191",
+    "series": "DC x Sonic the Hedgehog",
+    "number": "3",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0425dc226",
+    "lunar": "0425DC226",
+    "series": "Teen Titans Go!",
+    "number": "4",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0425dc224",
+    "lunar": "0425DC224",
+    "series": "DC x Sonic the Hedgehog",
+    "number": "4",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0525dc232",
+    "lunar": "0525DC232",
+    "series": "Teen Titans Go!",
+    "number": "5",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0525dc236",
+    "lunar": "0525DC236",
+    "series": "DC W.I.P. All Star Superman",
+    "number": "1",
+    "decision": "watch",
+    "reason": "W.I.P. edition. Do not substitute DC GO or original"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0525dc230",
+    "lunar": "0525DC230",
+    "series": "DC x Sonic the Hedgehog",
+    "number": "5",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0625dc225",
+    "lunar": "0625DC225",
+    "series": "Teen Titans Go!",
+    "number": "6",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0725dc226",
+    "lunar": "0725DC226",
+    "series": "Teen Titans Go!",
+    "number": "7",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0725dc220",
+    "lunar": "0725DC220",
+    "series": "C.O.R.T.: Children of the Round Table",
+    "number": "1",
+    "decision": "watch",
+    "reason": "No verified match. Check publisher title and rights"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0725dc016",
+    "lunar": "0725DC016",
+    "series": "Red Hood",
+    "number": "1",
+    "decision": "watch",
+    "reason": "Cancelled series. Check digital withdrawal separately"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0725dc031",
+    "lunar": "0725DC031",
+    "series": "DC W.I.P. Absolute Batman",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-absolute-batman-1-2025-1/0e4f24a3-b009-4877-9926-2ec3996c4f4d"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0825dc0216",
+    "lunar": "0825DC0216",
+    "series": "Teen Titans Go!",
+    "number": "8",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0625dc197",
+    "lunar": "0625DC197",
+    "series": "Batman: The Long Halloween – The Last Halloween",
+    "number": "9",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batman-the-long-halloween-the-last-halloween-2024-9/d4776057-7526-423e-ab92-7ace0be83ebc"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0825dc0214",
+    "lunar": "0825DC0214",
+    "series": "C.O.R.T.: Children of the Round Table",
+    "number": "2",
+    "decision": "watch",
+    "reason": "No verified match. Check publisher title and rights"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0825dc0225",
+    "lunar": "0825DC0225",
+    "series": "DC W.I.P. American Vampire",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-american-vampire-1-2025-1/b5635e3d-5092-4dd9-9073-47973e7871d8"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0925dc0217",
+    "lunar": "0925DC0217",
+    "series": "Teen Titans Go!",
+    "number": "9",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0925dc0215",
+    "lunar": "0925DC0215",
+    "series": "C.O.R.T.: Children of the Round Table",
+    "number": "3",
+    "decision": "watch",
+    "reason": "No verified match. Check publisher title and rights"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1025dc0193",
+    "lunar": "1025DC0193",
+    "series": "Teen Titans Go!",
+    "number": "10",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1025dc0191",
+    "lunar": "1025DC0191",
+    "series": "C.O.R.T.: Children of the Round Table",
+    "number": "4",
+    "decision": "watch",
+    "reason": "No verified match. Check publisher title and rights"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1025dc0056",
+    "lunar": "1025DC0056",
+    "series": "Absolute Batman: Ark-M Special",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-batman-ark-m-2026-1/0926eb68-38a6-4481-9ad6-604099307f4c"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1125dc0183",
+    "lunar": "1125DC0183",
+    "series": "Teen Titans Go!",
+    "number": "11",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1125dc0179",
+    "lunar": "1125DC0179",
+    "series": "C.O.R.T.: Children of the Round Table",
+    "number": "5",
+    "decision": "watch",
+    "reason": "No verified match. Check publisher title and rights"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1225dc0223",
+    "lunar": "1225DC0223",
+    "series": "Teen Titans Go!",
+    "number": "12",
+    "decision": "watch",
+    "reason": "All ages. No matching issue in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1225dc0082",
+    "lunar": "1225DC0082",
+    "series": "Absolute Wonder Woman Annual 2026",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-wonder-woman-2026-annual-2026-1/5f161846-110b-4505-ac0b-42a3e64578d1"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1225dc0221",
+    "lunar": "1225DC0221",
+    "series": "C.O.R.T.: Children of the Round Table",
+    "number": "6",
+    "decision": "watch",
+    "reason": "No verified match. Check publisher title and rights"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-1225dc0218",
+    "lunar": "1225DC0218",
+    "series": "DC W.I.P. Dark Nights Metal",
+    "number": "1",
+    "decision": "link",
+    "reason": "DC W.I.P. series and issue listings identify the edition. Date discrepancy, keep Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-dark-nights-metal-1-2026-1/e083baf6-b2e5-4290-bbf2-d7e5301582c2",
+    "source": "https://www.dcuniverseinfinite.com/comics/series/dc-wip-2025/646bf378-712f-4c54-955e-3b341f9d445b"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0326dc0113",
+    "lunar": "0326DC0113",
+    "series": "DC x Sonic the Hedgehog: The Metal Legion",
+    "number": "1",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0426dc0178",
+    "lunar": "0426DC0178",
+    "series": "DC x Sonic the Hedgehog: The Metal Legion",
+    "number": "2",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0426dc0204",
+    "lunar": "0426DC0204",
+    "series": "DC W.I.P. Supergirl Woman of Tomorrow",
+    "number": "1",
+    "decision": "link",
+    "reason": "DC W.I.P. series and issue listings identify the edition. Date discrepancy, keep Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-supergirl-woman-of-tomorrow-1-2026-1/2cc47296-475d-4576-99b9-ae0af266bd12",
+    "source": "https://www.dcuniverseinfinite.com/comics/series/dc-wip-2025/646bf378-712f-4c54-955e-3b341f9d445b"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0526dc0166",
+    "lunar": "0526DC0166",
+    "series": "DC x Sonic the Hedgehog: The Metal Legion",
+    "number": "3",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0526dc0177",
+    "lunar": "0526DC0177",
+    "series": "Dark Knights of Steel: Heir to the Sea",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dark-knights-of-steel-ll-special-heir-to-the-sea-2026-1/118aecaa-763a-4cbc-95c7-27d325fbd8de"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0626dc0166",
+    "lunar": "0626DC0166",
+    "series": "DC x Sonic the Hedgehog: The Metal Legion",
+    "number": "4",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0726dc0206",
+    "lunar": "0726DC0206",
+    "series": "DC x Sonic the Hedgehog: The Metal Legion",
+    "number": "5",
+    "decision": "watch",
+    "reason": "Licensed crossover. No matching run in cache"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0726dc0238",
+    "lunar": "0726DC0238",
+    "series": "DC W.I.P. Batman the Dark Knight Returns",
+    "number": "1",
+    "decision": "link",
+    "reason": "DC W.I.P. series and issue listings identify the edition. Date discrepancy, keep Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-batman-the-dark-knight-returns-1-2026-1/7865cdea-965c-4053-b9cd-8495b7156947",
+    "source": "https://www.dcuniverseinfinite.com/comics/series/dc-wip-2025/646bf378-712f-4c54-955e-3b341f9d445b"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0726dc0239",
+    "lunar": "0726DC0239",
+    "series": "DC W.I.P. Watchmen",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/dc-wip-watchmen-1-2026/d68c50c9-ac8c-4d62-b2fc-a2f916f46a25"
+  },
+  {
+    "date": "2026-12-22",
+    "id": "lunar-0726dc0153",
+    "lunar": "0726DC0153",
+    "series": "Wonder Woman 2026 Annual Wonder War the Matriarch Special",
+    "number": "1",
+    "decision": "link",
+    "reason": "DCUI issue listing matches title and edition. Preserve Lunar print date.",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/wonder-woman-annual-wonder-war-the-matriarch-2026-1/45a87020-88f9-46ee-b147-321601a1d547",
+    "source": "https://www-us-west-2.dcuniverseinfinite.com/comics/book/wonder-woman-annual-wonder-war-the-matriarch-2026-1/45a87020-88f9-46ee-b147-321601a1d547/c"
+  }
+]

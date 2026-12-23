@@ -32,7 +32,8 @@ jobs:
             if curl -fsSL --max-time 30 --retry 1 "$url?run=$GITHUB_RUN_ID" -o report.json &&
                jq -e --arg today "$(date +%F)" '
                  .through == $today and .ultraChecked == $today and
-                 (.weeks | has($today)) and .missingPrevious == []
+                 (.weeks | has($today)) and .missingPrevious == [] and
+                 (.health.ultraCurrent | length > 0) and (.catalogSHA256 | length == 64)
                ' report.json; then
               refresh=false
               echo "Pages already contains the validated Wednesday catalog." >> "$GITHUB_STEP_SUMMARY"
@@ -59,6 +60,7 @@ jobs:
           python3 crossovers.py
           jq -r '.warnings[], (.review | keys[])' crossover-review.json >> "$GITHUB_STEP_SUMMARY"
       - run: python3 -m unittest
+      - run: python3 monitor.py .
       - name: Preserve the validated baseline
         run: |
           git config user.name 'github-actions[bot]'

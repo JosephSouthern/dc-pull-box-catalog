@@ -1,0 +1,25 @@
+name: Wednesday catalog health
+on:
+  workflow_dispatch:
+  schedule:
+    # After all three Wednesday refresh opportunities.
+    - cron: '47 22 * * 3'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      TZ: America/Chicago
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check deployed data and open review queue
+        run: |
+          set -euo pipefail
+          mkdir live
+          for file in catalog.json report.json crossover-review.json; do
+            curl --fail --silent --show-error --location --retry 2 --max-time 25 \
+              "https://josephsouthern.github.io/dc-pull-box-catalog/$file?check=$GITHUB_RUN_ID" -o "live/$file"
+          done
+          python3 monitor.py live --live

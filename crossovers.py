@@ -225,6 +225,8 @@ def publish(refresh=False):
     validate(items)
     report = json.loads((ROOT/'report.json').read_text())
     report['crossovers'] = summary
+    from reliability import digest
+    report['catalogSHA256'] = digest(items)
     write(APP,items)
     write(ORDER_FILE,orders)
     write(ROOT/'report.json',report)

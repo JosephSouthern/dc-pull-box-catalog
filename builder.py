@@ -196,6 +196,10 @@ def build(today, partial=False, since=START):
             candidates_in_run = continuation(item, published, books)
             if candidates_in_run is not None:
                 options = candidates_in_run
+        if item['id'] == 'lunar-1026dc0083':
+            # Do not inherit a previous run while waiting for the verified successor.
+            successor = books.get('harley-quinn-2021-69')
+            options = [successor] if successor and successor in options else []
         quality.resolve(item, reviews, options, used)
         if 'url' not in item:
             if options:

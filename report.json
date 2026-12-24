@@ -1,7 +1,7 @@
 {
   "through": "2026-12-23",
   "issues": 1350,
-  "linked": 1273,
+  "linked": 1272,
   "weeks": {
     "2024-10-02": 15,
     "2024-10-09": 7,
@@ -588,10 +588,15 @@
       "100 Bullets: The US of Anger",
       "6",
       "1026DC0169"
+    ],
+    [
+      "2026-12-23",
+      "Harley Quinn",
+      "69",
+      "1026DC0083"
     ]
   ],
   "ultraUnmatched": [
-    "harley-quinn-2021-68",
     "dc-finest-the-joker-the-last-ha-ha",
     "kingdom-come-30th-anniversary-deluxe-edition"
   ],
@@ -637,6 +642,7 @@
       "lunar-1026dc0042",
       "lunar-0926dc0180",
       "lunar-1026dc0138",
+      "lunar-1026dc0083",
       "lunar-1026dc0119",
       "lunar-1026dc0101",
       "lunar-1026dc0125",
@@ -685,6 +691,7 @@
       "lunar-0926dc0030",
       "lunar-0926dc0052",
       "lunar-0926dc0091",
+      "lunar-0926dc0099",
       "lunar-0926dc0115",
       "lunar-0926dc0143",
       "lunar-0926dc0156",
@@ -769,6 +776,10 @@
         "firstSeen": "2026-12-23",
         "lastSeen": "2026-12-23"
       },
+      "lunar-0926dc0099": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
       "lunar-0926dc0143": {
         "firstSeen": "2026-12-23",
         "lastSeen": "2026-12-23"
@@ -797,5 +808,5 @@
     "required": 85,
     "optional": 93
   },
-  "catalogSHA256": "4450f89a47cc90284ea146fa61272120327549cc1b9c46b9ed07f0853e06f44e"
+  "catalogSHA256": "b55d8b980f6f58b505625e441e65292dd4cd0401d19a3a424d6d2c762127fdac"
 }

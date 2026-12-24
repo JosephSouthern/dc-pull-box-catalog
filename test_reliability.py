@@ -166,3 +166,20 @@ runpy.run_module('monitor',run_name='__main__')"""
         prev = {'print':'2026-12-23','url':b.DCUI+'/comics/book/harley-quinn-2016-69/d07966f2-cfbb-463a-aabe-360ac4d09e54'}
         item = dict(series='Harley Quinn', number='70', print='2027-01-27')
         self.assertIsNone(b.continuation(item,{('Harley Quinn','69'):[prev]},books))
+
+class HarleyTransitionTests(unittest.TestCase):
+    def test_only_retired_destinations_migrate(self):
+        import correct_harley as fix
+        old = [dict(id='lunar-'+sku.lower(), series='Harley Quinn', number=n,
+                    lunar=sku, print=day, url=fix.BOOK+'2016-'+n+'/'+uid)
+               for n,(sku,day,uid) in fix.FIXES.items()]
+        updated = fix.corrected(old)
+        self.assertEqual(updated[0]['url'],fix.VERIFIED)
+        self.assertNotIn('url',updated[1])
+        self.assertEqual([r['id'] for r in old],[r['id'] for r in updated])
+        with self.assertRaises(ValueError):
+            fix.corrected(updated)
+        with self.assertRaises(ValueError):
+            fix.corrected([old[0],dict(old[1],series='Wrong')])
+        with self.assertRaises(ValueError):
+            q.compatible(updated,old)

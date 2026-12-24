@@ -12247,7 +12247,8 @@
     "number": "57",
     "line": "DC",
     "print": "2026-11-18",
-    "lunar": "0926DC0174"
+    "lunar": "0926DC0174",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/batmansuperman-worlds-finest-2022-57/35298353-7755-4569-a5d5-9cbfeabc07b6"
   },
   {
     "id": "lunar-0926dc0040",
@@ -12264,7 +12265,8 @@
     "number": "93",
     "line": "DC",
     "print": "2026-11-18",
-    "lunar": "0926DC0103"
+    "lunar": "0926DC0103",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/catwoman-2018-93/54d5eadd-5c93-46ae-968a-0ff2e09028e1"
   },
   {
     "id": "lunar-0926dc0037",
@@ -12281,7 +12283,8 @@
     "number": "1115",
     "line": "DC",
     "print": "2026-11-18",
-    "lunar": "0926DC0111"
+    "lunar": "0926DC0111",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/detective-comics-2016-1115/3ede5207-6dee-4557-a93c-3e2af92aea06"
   },
   {
     "id": "lunar-0926dc0197",
@@ -12307,7 +12310,8 @@
     "number": "41",
     "line": "DC",
     "print": "2026-11-18",
-    "lunar": "0926DC0164"
+    "lunar": "0926DC0164",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/new-titans-2023-41/d759c6c2-8665-4ba0-be74-12cd5c14f8ee"
   },
   {
     "id": "lunar-0926dc0107",
@@ -12315,7 +12319,8 @@
     "number": "144",
     "line": "DC",
     "print": "2026-11-18",
-    "lunar": "0926DC0107"
+    "lunar": "0926DC0107",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/nightwing-2016-144/8aa97def-ff37-4b26-8377-072b5e44b8a6"
   },
   {
     "id": "lunar-0926dc0126",
@@ -12332,7 +12337,8 @@
     "number": "39",
     "line": "DC",
     "print": "2026-11-18",
-    "lunar": "0926DC0134"
+    "lunar": "0926DC0134",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/wonder-woman-2023-39/f8584f19-2f03-4c8a-9df4-427a95c2ae5c"
   },
   {
     "id": "lunar-0926dc0052",
@@ -12340,7 +12346,9 @@
     "number": "26",
     "line": "Absolute Universe",
     "print": "2026-11-25",
-    "lunar": "0926DC0052"
+    "lunar": "0926DC0052",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/absolute-wonder-woman-2024-26/c19e1545-42bb-4c1c-a7d1-7d0c2597fc3b",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0091",
@@ -12415,7 +12423,9 @@
     "event": "Green Lantern: First Light",
     "order": 3,
     "optional": false,
-    "role": "core"
+    "role": "core",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/green-lantern-2023-41/1b784256-92e8-4727-acf3-d655baaed70d",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0099",
@@ -12436,7 +12446,9 @@
     "event": "Villain Amnesty",
     "order": 9,
     "optional": true,
-    "role": "tie-in"
+    "role": "tie-in",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/justice-league-unlimited-2024-25/7feaa65c-350c-4614-b8c1-b5be456b2e2c",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0222",
@@ -12452,7 +12464,9 @@
     "number": "44",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0115"
+    "lunar": "0926DC0115",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/superman-2023-44/e93add55-f279-42e3-99e1-da2c6f9bf243",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0160",
@@ -12460,7 +12474,9 @@
     "number": "39",
     "line": "DC",
     "print": "2026-11-25",
-    "lunar": "0926DC0160"
+    "lunar": "0926DC0160",
+    "url": "https://www.dcuniverseinfinite.com/comics/book/the-flash-2023-39/c799ac5c-df82-4479-9bec-b7ef73c59200",
+    "confirmed": "2026-12-23"
   },
   {
     "id": "lunar-0926dc0030",

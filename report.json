@@ -1,7 +1,7 @@
 {
   "through": "2026-12-23",
   "issues": 1350,
-  "linked": 1262,
+  "linked": 1273,
   "weeks": {
     "2024-10-02": 15,
     "2024-10-09": 7,
@@ -320,76 +320,10 @@
       "0726DC0206"
     ],
     [
-      "2026-11-18",
-      "Batman/Superman: World’s Finest",
-      "57",
-      "0926DC0174"
-    ],
-    [
-      "2026-11-18",
-      "Catwoman",
-      "93",
-      "0926DC0103"
-    ],
-    [
-      "2026-11-18",
-      "Detective Comics",
-      "1115",
-      "0926DC0111"
-    ],
-    [
-      "2026-11-18",
-      "New Titans",
-      "41",
-      "0926DC0164"
-    ],
-    [
-      "2026-11-18",
-      "Nightwing",
-      "144",
-      "0926DC0107"
-    ],
-    [
-      "2026-11-18",
-      "Wonder Woman",
-      "39",
-      "0926DC0134"
-    ],
-    [
-      "2026-11-25",
-      "Absolute Wonder Woman",
-      "26",
-      "0926DC0052"
-    ],
-    [
-      "2026-11-25",
-      "Green Lantern",
-      "41",
-      "0926DC0156"
-    ],
-    [
-      "2026-11-25",
-      "Justice League Unlimited",
-      "25",
-      "0926DC0143"
-    ],
-    [
       "2026-11-25",
       "Limited Collectors Edition",
       "64",
       "0926DC0222"
-    ],
-    [
-      "2026-11-25",
-      "Superman",
-      "44",
-      "0926DC0115"
-    ],
-    [
-      "2026-11-25",
-      "The Flash",
-      "39",
-      "0926DC0160"
     ],
     [
       "2026-12-02",
@@ -657,23 +591,13 @@
     ]
   ],
   "ultraUnmatched": [
-    "absolute-wonder-woman-2024-26",
-    "justice-league-unlimited-2024-25",
-    "superman-2023-44",
-    "green-lantern-2023-41",
-    "the-flash-2023-39",
     "harley-quinn-2021-68",
     "dc-finest-the-joker-the-last-ha-ha",
     "kingdom-come-30th-anniversary-deluxe-edition"
   ],
   "health": {
     "pending": [
-      "lunar-0926dc0052",
-      "lunar-0926dc0156",
-      "lunar-0926dc0143",
       "lunar-0926dc0222",
-      "lunar-0926dc0115",
-      "lunar-0926dc0160",
       "lunar-1026dc0046",
       "lunar-1026dc0063",
       "lunar-1026dc0070",
@@ -753,47 +677,18 @@
       "lunar-0626dc0166",
       "lunar-0726dc0206"
     ],
-    "review": [
-      {
-        "id": "lunar-0926dc0174",
-        "title": "Batman/Superman: World’s Finest #57",
-        "candidates": []
-      },
-      {
-        "id": "lunar-0926dc0103",
-        "title": "Catwoman #93",
-        "candidates": []
-      },
-      {
-        "id": "lunar-0926dc0111",
-        "title": "Detective Comics #1115",
-        "candidates": []
-      },
-      {
-        "id": "lunar-0926dc0164",
-        "title": "New Titans #41",
-        "candidates": []
-      },
-      {
-        "id": "lunar-0926dc0107",
-        "title": "Nightwing #144",
-        "candidates": []
-      },
-      {
-        "id": "lunar-0926dc0134",
-        "title": "Wonder Woman #39",
-        "candidates": []
-      }
-    ],
-    "warnings": [
-      "Ultra matches fell by more than half",
-      "More unmatched Ultra entries than matches"
-    ],
+    "review": [],
+    "warnings": [],
     "ultraCurrent": [
       "lunar-0826dc0107",
       "lunar-0926dc0023",
       "lunar-0926dc0030",
+      "lunar-0926dc0052",
       "lunar-0926dc0091",
+      "lunar-0926dc0115",
+      "lunar-0926dc0143",
+      "lunar-0926dc0156",
+      "lunar-0926dc0160",
       "lunar-0926dc0186",
       "lunar-0926dc0195"
     ],
@@ -846,6 +741,10 @@
         "firstSeen": "2026-12-15",
         "lastSeen": "2026-12-16"
       },
+      "lunar-0926dc0052": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
       "lunar-0926dc0091": {
         "firstSeen": "2026-12-23",
         "lastSeen": "2026-12-23"
@@ -866,6 +765,22 @@
         "firstSeen": "2026-12-23",
         "lastSeen": "2026-12-23"
       },
+      "lunar-0926dc0156": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0926dc0143": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0926dc0115": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
+      "lunar-0926dc0160": {
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23"
+      },
       "lunar-0926dc0030": {
         "firstSeen": "2026-12-23",
         "lastSeen": "2026-12-23"
@@ -882,5 +797,5 @@
     "required": 85,
     "optional": 93
   },
-  "catalogSHA256": "253b55b3af623a854c6e0d6a255a985d0e2e5da1f8f49099e16e17e24c573081"
+  "catalogSHA256": "4450f89a47cc90284ea146fa61272120327549cc1b9c46b9ed07f0853e06f44e"
 }

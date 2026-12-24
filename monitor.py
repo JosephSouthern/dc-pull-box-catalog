@@ -6,7 +6,6 @@ import hashlib
 import json
 import os
 from pathlib import Path
-import sys
 
 from reliability import require
 
@@ -68,5 +67,6 @@ if __name__ == '__main__':
             print(summary, file=out)
             for issue in issues:
                 print('- '+str(issue).replace('\n',' '), file=out)
-    if args.live and issues:
-        sys.exit('Published catalog needs review. See job summary and report.json.')
+    # Only verification errors fail the check. Reviews are delivered separately.
+    if issues:
+        print('Review requested. See the job summary, report.json and crossover-review.json.')

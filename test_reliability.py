@@ -121,3 +121,48 @@ class ReliabilityTests(unittest.TestCase):
                     b.build(day,since=day+dt.timedelta(days=1))
             for name in ('catalog.json','report.json'):
                 self.assertEqual((folder/name).read_bytes(),(b.ROOT/name).read_bytes())
+
+class ReviewPolicyTests(unittest.TestCase):
+    def test_continuation_preserves_volume(self):
+        item = dict(series='The Flash',number='39',print='2026-11-25')
+        prefix = b.DCUI+'/comics/book/the-flash-2023-'
+        uid = '12345678-0000-4000-8000-123456789012'
+        prev = {'print':'2026-10-28','url':prefix+'38/'+uid}
+        prior = {('The Flash','38'):[prev]}
+        books = {'the-flash-2016-39':'wrong'}
+        self.assertEqual(b.continuation(item,prior,books), [])
+        books['the-flash-2023-39'] = 'right'
+        self.assertEqual(b.continuation(item,prior,books), ['right'])
+        prev['print'] = '2019-01-01'
+        self.assertIsNone(b.continuation(item,prior,books))
+
+    def test_live_reviews_succeed_but_bad_data_fails(self):
+        import subprocess, sys
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for name in ['report.json','catalog.json']:
+                (folder/name).write_bytes((b.ROOT/name).read_bytes())
+            b.write(folder/'crossover-review.json',dict(warnings=[],review={'example':{}}))
+            # Freeze the monitor clock to the published day.
+            code = """import datetime,json,runpy,sys
+from pathlib import Path
+day = json.loads((Path(sys.argv[1])/'report.json').read_text())['through']
+class Clock(datetime.date):
+    @classmethod
+    def today(cls): return cls.fromisoformat(day)
+datetime.date = Clock
+runpy.run_module('monitor',run_name='__main__')"""
+            cmd = [sys.executable,'-c',code,tmp,'--live']
+            result = subprocess.run(cmd,cwd=b.ROOT,capture_output=True,text=True)
+            self.assertEqual(result.returncode,0,result.stderr)
+            self.assertIn('Review requested',result.stdout)
+            (folder/'catalog.json').write_text('[]')
+            self.assertNotEqual(subprocess.run(cmd,cwd=b.ROOT,capture_output=True).returncode,0)
+
+    def test_obsolete_volume_cannot_spread(self):
+        slug = 'harley-quinn-2016-70'
+        books = {slug:'wrong'}
+        self.assertFalse(b.index_links(books)['harleyquinn','70'])
+        prev = {'print':'2026-12-23','url':b.DCUI+'/comics/book/harley-quinn-2016-69/d07966f2-cfbb-463a-aabe-360ac4d09e54'}
+        item = dict(series='Harley Quinn', number='70', print='2027-01-27')
+        self.assertIsNone(b.continuation(item,{('Harley Quinn','69'):[prev]},books))

@@ -14,7 +14,7 @@ jobs:
       TZ: America/Chicago
     steps:
       - uses: actions/checkout@v7
-      - name: Check deployed data and open review queue
+      - name: Verify deployed data and summarize reviews
         run: |
           set -euo pipefail
           mkdir live

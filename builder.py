@@ -77,9 +77,17 @@ def refresh_links(today):
         raise ValueError('Ultra collection format changed')
     write(CACHE/'ultra.json',dict(date=str(today),slugs=slugs,ids=ids))
 
+def obsolete_run(slug):
+    # This 2016 volume ended before our first week. Never extend the legacy
+    # #68/#69 mislinks or use them to infer a new issue's identity.
+    return slug.startswith('harley-quinn-2016-')
+
+
 def index_links(books):
     links = collections.defaultdict(list)
     for slug,url in books.items():
+        if obsolete_run(slug):
+            continue
         m = re.fullmatch(r'(.+?)-((?:19|20)\d\d)(?:-20\d\d)?-(\d+)(?:-[a-f0-9]{5})?',slug)
         if m:
             links[norm(m[1]),m[3]].append((int(m[2]),url))
@@ -139,6 +147,33 @@ def validate(result):
             quality.require(book not in uuids, 'Duplicate issue UUID '+str(book))
             uuids.add(book)
 
+def continuation(item, published, books):
+    """Use an exact, recent preceding issue to identify a run beyond the age cutoff."""
+    number = int(item['number'])
+    if number <= 1:
+        return None
+    previous = published.get((item['series'], str(number-1)), [])
+    day = dt.date.fromisoformat(item['print'])
+    stems = set()
+    for row in previous:
+        if not 0 < (day-dt.date.fromisoformat(row['print'])).days <= 120:
+            continue
+        match = LINK.fullmatch(row.get('url', ''))
+        if match and obsolete_run(match[1]):
+            continue
+        if match and match[1].endswith('-'+str(number-1)):
+            stem = match[1].rsplit('-',1)[0]
+            if re.fullmatch(r'.+-(?:19|20)\d{2}',stem) and norm(stem[:-5]) == norm(item['series']):
+                stems.add(stem)
+    if not stems:
+        return None
+    # A known run without an indexed successor must not fall back to a different volume.
+    if len(stems) != 1:
+        return []
+    slug = stems.pop()+'-'+str(number)
+    return [books[slug]] if slug in books else []
+
+
 def build(today, partial=False, since=START):
     books = json.loads((CACHE/'links.json').read_text())
     ultra = json.loads((CACHE/'ultra.json').read_text())
@@ -151,8 +186,16 @@ def build(today, partial=False, since=START):
         quality.require(len(retained)*100 >= 95*len(historically_linked), 'Book index lost over 5% of known links')
     reviews = quality.decisions(json.loads((ROOT/'link-decisions.json').read_text()))
     previous = json.loads((ROOT/'report.json').read_text())
+    published = collections.defaultdict(list)
+    for row in old:
+        if row.get('url'):
+            published[row['series'], row['number']].append(row)
     held = {}
     def resolve(item, options):
+        if not item.get('url') and item['id'] not in reviews:
+            candidates_in_run = continuation(item, published, books)
+            if candidates_in_run is not None:
+                options = candidates_in_run
         quality.resolve(item, reviews, options, used)
         if 'url' not in item:
             if options:

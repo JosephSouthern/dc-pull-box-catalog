@@ -74,7 +74,7 @@ jobs:
         run: |
           mkdir site
           cp catalog.json report.json reading-orders.json crossover-review.json review-decisions.json site/
-          echo '<title>DC Pull Box</title><h1>DC Pull Box</h1><a href="catalog.json">Issue catalog</a> · <a href="report.json">Coverage report</a> · <a href="reading-orders.json">Reading orders</a> · <a href="crossover-review.json">Crossover review</a> · <a href="review-decisions.json">Review history</a>' > site/index.html
+          cp web/index.html web/privacy.html web/style.css site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
